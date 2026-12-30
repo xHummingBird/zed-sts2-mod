@@ -17,7 +17,7 @@ public class CounterAttack() : ZedCard(
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new BlockVar(
-            13m,
+            14m,
             ValueProp.Move),
 
         new PowerVar<CounterAttackPower>(
@@ -44,6 +44,6 @@ public class CounterAttack() : ZedCard(
     protected override void OnUpgrade()
     {
         DynamicVars.Block.UpgradeValueBy(
-            4m);
+            5m);
     }
 }
