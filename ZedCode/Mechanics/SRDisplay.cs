@@ -29,7 +29,7 @@ public partial class SRDisplay : Control
         new(0f, 15f);
 
     private static readonly Vector2 HoverTipOffset =
-        new(0f, -450f);
+        new(0f, -500f);
 
     private static readonly Texture2D SuperReincarnationTexture =
         GD.Load<Texture2D>(

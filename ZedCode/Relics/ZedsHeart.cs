@@ -50,6 +50,11 @@ public class ZedsHeart : ZedRelic
 
     public int MaxSuperReincarnationLevel =>
         MaximumSuperReincarnationLevel;
+    
+    public override bool ShowCounter => true;
+
+    public override int DisplayAmount =>
+        SuperReincarnationLevel;
 
     public bool IsMaxSuperReincarnationLevel =>
         SuperReincarnationLevel >=

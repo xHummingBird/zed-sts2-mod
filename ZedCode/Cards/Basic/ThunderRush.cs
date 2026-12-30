@@ -17,7 +17,7 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => 
     [
-        new DamageVar(9, ValueProp.Move),
+        new DamageVar(7, ValueProp.Move),
         new PowerVar<VulnerablePower>(1)
     ];
     
@@ -67,7 +67,7 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
     
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(4);
+        DynamicVars.Damage.UpgradeValueBy(3);
         DynamicVars.Vulnerable.UpgradeValueBy(1);
     }
 }
