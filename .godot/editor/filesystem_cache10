@@ -5,7 +5,7 @@ Zed.json::JSON::-1::1798622728::0::1::::<><><>0<>0<><>::
 ::res://bin/::1795966944
 ::res://bin/ExportRelease/::1795966944
 ::res://bin/ExportRelease/net9.0/::1795966944
-::res://bin/ExportRelease/net9.0/publish/::1798629571
+::res://bin/ExportRelease/net9.0/publish/::1798631526
 Zed.deps.json::JSON::-1::1798622495::0::1::::<><><>0<>0<><>::
 ::res://Zed/::1796217596
 mod_image.png::CompressedTexture2D::371945175034392816::1795953328::1795956802::1::::<><><>0<>0<>2028915e52c04ad3a9a14374086fc7cf<>res://.godot/imported/mod_image.png-2972d65d90ac58de6142f2944ebf3d3d.ctex::
@@ -94,7 +94,7 @@ wire_transfer.png::CompressedTexture2D::5831125646175744749::1798607422::1798608
 zero_hour.png::CompressedTexture2D::8686402138087172415::1798548753::1798549306::1::::<><><>0<>0<>5b2fe155e5ae65b5c7ecacaebecad56f<>res://.godot/imported/zero_hour.png-633e463fb3ec75bec0d736e1582936c5.ctex::
 zombie_revival.png::CompressedTexture2D::1088655420442002768::1798550361::1798552503::1::::<><><>0<>0<>868dcfbda2bb73dbaa9b4127a338dc00<>res://.godot/imported/zombie_revival.png-652c7b00d896cdd767aca07e4ac3da56.ctex::
 z_infinity.png::CompressedTexture2D::2848834534926721525::1798538520::1798549306::1::::<><><>0<>0<>51f5b906d33a5bacdd2c4f38e15437c3<>res://.godot/imported/z_infinity.png-8275494b93ce59a1013f065f43c24f2a.ctex::
-::res://Zed/images/charui/::1798629325
+::res://Zed/images/charui/::1798631458
 big_energy.png::CompressedTexture2D::6105005434491885380::1795956055::1795956803::1::::<><><>0<>0<>9ddc3273ddea804c9ef1f5f3e73829ee<>res://.godot/imported/big_energy.png-8075dc2c836044ed9c76c10b2f377652.ctex::
 blank.png::CompressedTexture2D::5951223727565982847::1779251827::1796216106::1::::<><><>0<>0<>4415bcd74c306148b223b0d1138a61d1<>res://.godot/imported/blank.png-dde1ab1ba34d6014c0dae91757abb41c.ctex::
 character_icon_char_name.png::CompressedTexture2D::1191643488585172420::1795953327::1795956802::1::::<><><>0<>0<>8adde33955c20a4a2910ed153c06628c<>res://.godot/imported/character_icon_char_name.png-c030e1d8933a64a6117d9393c6627bcc.ctex::
@@ -113,10 +113,10 @@ sr_ui.png::CompressedTexture2D::8616921303881523069::1795956208::1795956803::1::
 text_energy.png::CompressedTexture2D::6545641642586736902::1798617317::1798618841::1::::<><><>0<>0<>ebf8d2ecc690e238707bc2f166a6f609<>res://.godot/imported/text_energy.png-8f82921b4d06f535fb2d55538fff24ca.ctex::
 zed.webp::CompressedTexture2D::1716680117442243742::1795953981::1795956803::1::::<><><>0<>0<>8e17582bb70af544b02ec2431e2d9040<>res://.godot/imported/zed.webp-c380ebc2426cd70e3b318b62f2bd6237.ctex::
 zed_bg.png::CompressedTexture2D::4149184295032796522::1795953986::1795956803::1::::<><><>0<>0<>d559a27bc7cd9dbd5b48e66ed100b996<>res://.godot/imported/zed_bg.png-a2ce76ed0d7cf211707bb8fa8d73911a.ctex::
-zed_hand_paper.png::CompressedTexture2D::32888502434444402::1798629294::1798629574::1::::<><><>0<>0<>35b71364f6c2148ab9e2f11dbe09b5a8<>res://.godot/imported/zed_hand_paper.png-ea992e29964057a6f5345456e0930c04.ctex::
-zed_hand_point.png::CompressedTexture2D::4407741043931628494::1798629303::1798629574::1::::<><><>0<>0<>35d72ef0969a73a5c3a6d52819f968b8<>res://.godot/imported/zed_hand_point.png-2cb8a8940411bc7f9aee5f70b0b7a6ee.ctex::
-zed_hand_rock.png::CompressedTexture2D::429428880292508972::1798629325::1798629574::1::::<><><>0<>0<>c221d3db3478a137a0c2f5a1277f6de5<>res://.godot/imported/zed_hand_rock.png-7a6f9d30932ea69ee447bea7bdf34966.ctex::
-zed_hand_scissor.png::CompressedTexture2D::7866264134245725533::1798629314::1798629574::1::::<><><>0<>0<>30c237e42976bc035f6f84db6e99ed5a<>res://.godot/imported/zed_hand_scissor.png-93951c89787e62c60158e486a8ddd9ef.ctex::
+zed_hand_paper.png::CompressedTexture2D::32888502434444402::1798629294::1798631458::1::::<><><>0<>0<>35b71364f6c2148ab9e2f11dbe09b5a8<>res://.godot/imported/zed_hand_paper.png-ea992e29964057a6f5345456e0930c04.ctex::
+zed_hand_point.png::CompressedTexture2D::4407741043931628494::1798629303::1798631458::1::::<><><>0<>0<>35d72ef0969a73a5c3a6d52819f968b8<>res://.godot/imported/zed_hand_point.png-2cb8a8940411bc7f9aee5f70b0b7a6ee.ctex::
+zed_hand_rock.png::CompressedTexture2D::429428880292508972::1798629325::1798631458::1::::<><><>0<>0<>c221d3db3478a137a0c2f5a1277f6de5<>res://.godot/imported/zed_hand_rock.png-7a6f9d30932ea69ee447bea7bdf34966.ctex::
+zed_hand_scissor.png::CompressedTexture2D::7866264134245725533::1798629314::1798631458::1::::<><><>0<>0<>30c237e42976bc035f6f84db6e99ed5a<>res://.godot/imported/zed_hand_scissor.png-93951c89787e62c60158e486a8ddd9ef.ctex::
 ::res://Zed/images/powers/::1795956802
 power.png::CompressedTexture2D::5296972713122558162::1795953327::1795956802::1::::<><><>0<>0<>0a9e37e412008c27b012f67715645703<>res://.godot/imported/power.png-12bc4e0175c7e9bee4225e73389edfdd.ctex::
 ::res://Zed/images/powers/big/::1798619010
@@ -503,7 +503,7 @@ StaticPower.cs::CSharpScript::3760049972346852894::1798554331::0::1::::<><><>0<>
 TenacityPower.cs::CSharpScript::8744382215301788678::1796397528::0::1::::<><><>0<>0<><>::
 ZedPower.cs::CSharpScript::4638964092262573514::1796216020::0::1::::<><><>0<>0<><>::
 ZeroHourPower.cs::CSharpScript::8974958207402010127::1796397941::0::1::::<><><>0<>0<><>::
-::res://ZedCode/Relics/::1798623315
+::res://ZedCode/Relics/::1798631517
 BiekosBow.cs::CSharpScript::8513096969557559876::1798554211::0::1::::<><><>0<>0<><>::
 BrokenAntenna.cs::CSharpScript::4364736061726148615::1798554257::0::1::::<><><>0<>0<><>::
 CerberusCollar.cs::CSharpScript::8497004760071687899::1798554078::0::1::::<><><>0<>0<><>::
@@ -511,9 +511,9 @@ CerberusSuit.cs::CSharpScript::2189778528607909897::1798554459::0::1::::<><><>0<
 Godslayer.cs::CSharpScript::184719622012695521::1798554349::0::1::::<><><>0<>0<><>::
 InsulatedJacket.cs::CSharpScript::2714104432792021514::1798554270::0::1::::<><><>0<>0<><>::
 LightningCore.cs::CSharpScript::4288902013961281217::1798553788::0::1::::<><><>0<>0<><>::
-OverchargeRelicBase.cs::CSharpScript::5996652428558942480::1798469627::0::1::::<><><>0<>0<><>::
+OverchargeRelicBase.cs::CSharpScript::5996652428558942480::1798631517::0::1::::<><><>0<>0<><>::
 ThunderFistRelic.cs::CSharpScript::5485520464820839609::1798552432::0::1::::<><><>0<>0<><>::
 Trapezohedron.cs::CSharpScript::8420711981341762617::1798554100::0::1::::<><><>0<>0<><>::
 ZedRelic.cs::CSharpScript::8661732985038791215::1796216049::0::1::::<><><>0<>0<><>::
-ZedsHeart.cs::CSharpScript::1694075856536424035::1798623315::0::1::::<><><>0<>0<><>::
+ZedsHeart.cs::CSharpScript::1694075856536424035::1798631072::0::1::::<><><>0<>0<><>::
 ZedsKnuckle.cs::CSharpScript::7548267096904417448::1796216811::0::1::::<><><>0<>0<><>::

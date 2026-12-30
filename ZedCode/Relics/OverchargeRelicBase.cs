@@ -540,7 +540,15 @@ public abstract class OverchargeRelicBase : ZedRelic
         {
             return Task.CompletedTask;
         }
-
+        
+        if (Owner.Character is Character.Zed zed &&
+            creature != null)
+        {
+            zed.PlayAnimation(
+                creature,
+                "idle");
+        }
+        
         if (!LocalContext.IsMe(creature))
             return Task.CompletedTask;
 
