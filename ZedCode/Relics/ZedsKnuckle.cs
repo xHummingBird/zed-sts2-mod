@@ -1,6 +1,7 @@
-﻿namespace Zed.ZedCode.Relics;
+﻿using MegaCrit.Sts2.Core.Commands;
 
-public class ZedsKnuckle
+namespace Zed.ZedCode.Relics;
+
+public class ZedsKnuckle : OverchargeRelicBase
 {
-    
 }

@@ -1,6 +1,17 @@
-﻿namespace Zed.ZedCode.Extensions;
+﻿using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Localization;
 
-public class ZedStaticHoverTIps
+namespace Zed.ZedCode.Extensions;
+
+public class ZedStaticHoverTips
 {
-    
+    public static readonly IHoverTip Charge = new HoverTip(
+        new LocString("static_hover_tips", "ZED_CHARGE.title"),
+        new LocString("static_hover_tips", "ZED_CHARGE.description")
+    );
+
+    public static readonly IHoverTip SuperReincarnation = new HoverTip(
+        new LocString("static_hover_tips", "ZED_SUPER_REINCARNATION.title"),
+        new LocString("static_hover_tips", "ZED_SUPER_REINCARNATION.description")
+    );
 }

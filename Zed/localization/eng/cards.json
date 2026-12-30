@@ -1,3 +1,241 @@
 {
+  "ZED-STRIKE_ZED.description": "Deal {Damage:diff()} damage.",
+  "ZED-STRIKE_ZED.title": "Strike",
+
+  "ZED-DEFEND_ZED.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "ZED-DEFEND_ZED.title": "Defend",
+
+  "ZED-THUNDER_RUSH.description": "Deal {Damage:diff()} damage. \n{OverchargeIcon}: Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-THUNDER_RUSH.title": "Thunder Rush",
+
+  "ZED-STATIC_SHOCK.description": "Apply {StaticPower:diff()} [gold]Static[/gold].",
+  "ZED-STATIC_SHOCK.title": "Static Shock",
   
+  "ZED-MUSCLE_INCREASE.description": "Gain {StrengthPower:diff()} [gold]Strength[/gold].",
+  "ZED-MUSCLE_INCREASE.title": "Muscle Increase",
+
+  "ZED-CHANGER_OF_FATE.description": "Gain {energyPrefix:energyIcons(1)} at the start of each turn.",
+  "ZED-CHANGER_OF_FATE.title": "Changer of Fate",
+
+  "ZED-SUPER_REINCARNATOR.description": "Gain [gold]Strength[/gold] equal to your [gold]Super Reincarnation Level[/gold].",
+  "ZED-SUPER_REINCARNATOR.title": "Super Reincarnator",
+
+  "ZED-TENACITY.description": "While [gold]Overcharged[/gold], deal 25% more damage.",
+  "ZED-TENACITY.title": "Tenacity",
+
+  "ZED-GOD_KILLER.description": "Deal {GodKillerPower:diff()}% more damage to enemies with at least twice your Max HP.",
+  "ZED-GOD_KILLER.title": "God Killer",
+
+  "ZED-FEEDBACK_LOOP.description": "Increase [gold]Discharge[/gold] damage by {FeedbackLoopPower:diff()}.",
+  "ZED-FEEDBACK_LOOP.title": "Feedback Loop",
+
+  "ZED-POSITIVE_FEEDBACK.description": "Whenever you apply [gold]Static[/gold], draw {PositiveFeedbackPower:diff()} {PositiveFeedbackPower:plural:card|cards}.",
+  "ZED-POSITIVE_FEEDBACK.title": "Positive Feedback",
+
+  "ZED-FURY.description": "Whenever you gain [gold]Overcharge[/gold], gain {FuryPower:diff()} [gold]Strength[/gold].",
+  "ZED-FURY.title": "Fury",
+
+  "ZED-RESIDUAL_ENERGY.description": "Whenever you gain [gold]Overcharge[/gold], deal {ResidualEnergyPower:diff()} damage to ALL enemies.",
+  "ZED-RESIDUAL_ENERGY.title": "Residual Energy",
+
+  "ZED-DEFY_DEATH.description": "Gain {DexterityPower:diff()} [gold]Dexterity[/gold]. \nIf you have less than 50% HP, gain an additional {AdditionalDexterity:diff()} [gold]Dexterity[/gold].",
+  "ZED-DEFY_DEATH.title": "Defy Death",
+
+  "ZED-REBOUND.description": "The first time you play a 0{energyPrefix:energyIcons(1)} card each turn, return it to your [gold]Hand[/gold].",
+  "ZED-REBOUND.title": "Full Throttle",
+
+  "ZED-STATIC_FIELD.description": "Whenever you apply [gold]Static[/gold], gain {StaticFieldPower:diff()} [gold]Block[/gold].",
+  "ZED-STATIC_FIELD.title": "Static Field",
+
+  "ZED-RETRIBUTION.description": "0{energyPrefix:energyIcons(1)} cards deal {RetributionPower:diff()} additional damage. Double the additional damage against Elites and Bosses.",
+  "ZED-RETRIBUTION.title": "Retribution",
+
+  "ZED-HYPERACTIVE.description": "At the start of your turn, draw {HyperactivePower:diff()} additional {HyperactivePower:plural:card|cards}.",
+  "ZED-HYPERACTIVE.title": "Hyperactive",
+
+  "ZED-ZERO_HOUR.description": "At the start of your turn, add a random 0{energyPrefix:energyIcons(1)} card into your [gold]Hand[/gold]. It gains [gold]Exhaust[/gold].",
+  "ZED-ZERO_HOUR.title": "Zero Hour",
+
+  "ZED-CRITICAL_VOLTAGE.description": "Deal 25% more damage to enemies with [gold]Static[/gold].",
+  "ZED-CRITICAL_VOLTAGE.title": "Critical Voltage",
+  
+  "ZED-EXCESS_ENERGY.description": "Gain {Energy:energyIcons()}. \n{OverchargeIcon}: Gain {Energy:energyIcons()}.",
+  "ZED-EXCESS_ENERGY.title": "Excess Energy",
+
+  "ZED-BAD_CONDUCT.description": "Draw cards equal to the total [gold]Static[/gold] on ALL enemies.",
+  "ZED-BAD_CONDUCT.title": "Bad Conduct",
+
+  "ZED-POWER_CYCLE.description": "Shuffle your [gold]Hand[/gold] into your [gold]Draw Pile[/gold]. Draw {Cards:diff()} cards.\\n{OverchargeIcon}: Draw {AdditionalCards:diff()} additional cards.",
+  "ZED-POWER_CYCLE.title": "Power Cycle",
+
+  "ZED-STAY_CURRENT.description": "Gain {Block:diff()} [gold]Block[/gold]. \nNext turn, gain {ChargeNextTurnPower:diff()} [gold]Charge[/gold].",
+  "ZED-STAY_CURRENT.title": "Stay Current",
+
+  "ZED-GROUNDED.description": "Gain {Block:diff()} [gold]Block[/gold]. \n{OverchargeIcon}: Gain [gold]Block[/gold] again.",
+  "ZED-GROUNDED.title": "Grounded",
+
+  "ZED-WIRE_TRANSFER.description": "Apply {StaticPower:diff()} [gold]Static[/gold] to ALL enemies.",
+  "ZED-WIRE_TRANSFER.title": "Thunderous Beat",
+
+  "ZED-SHOCK_BARRIER.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {StaticPower:diff()} [gold]Static[/gold].",
+  "ZED-SHOCK_BARRIER.title": "Shock Barrier",
+
+  "ZED-POWER_TRIP.description": "Gain [gold]Strength[/gold] equal to your current [gold]Charge[/gold] this turn.",
+  "ZED-POWER_TRIP.title": "Power Trip",
+
+  "ZED-LIVE_WIRE.description": "Gain {Block:diff()} [gold]Block[/gold]. \n[gold]Discharge[/gold] {HitCount:diff()} {HitCount:plural:time|times}.",
+  "ZED-LIVE_WIRE.title": "Live Wire",
+
+  "ZED-OVERCLOCK.description": "Gain {Cards:diff()} [gold]Charge[/gold]. \nThis turn, [gold]Discharge[/gold] does not consume [gold]Charge[/gold]. Lose all [gold]Charge[/gold] at the end of your turn.",
+  "ZED-OVERCLOCK.title": "Overclock",
+
+  "ZED-FAST_CHARGING.description": "Gain [gold]Energy[/gold] and draw cards equal to your current [gold]Charge[/gold].",
+  "ZED-FAST_CHARGING.title": "Fast Charging",
+  
+  "ZED-JUMP_START.description": "Draw {Cards:diff()} cards. \n{OverchargeIcon}: Draw {AdditionalCards:diff()} more {AdditionalCards:plural:card|cards}.",
+  "ZED-JUMP_START.title": "Jump Start",
+
+  "ZED-SHOCK_FRENZY.description": "{IfUpgraded:show:Upgrade and put|Put} all 0{energyPrefix:energyIcons(1)} cards from your [gold]Draw Pile[/gold] and [gold]Discard Pile[/gold] into your [gold]Hand[/gold].",
+  "ZED-SHOCK_FRENZY.title": "Shock Frenzy",
+
+  "ZED-RESISTANCE.description": "Gain {Block:diff()} [gold]Block[/gold]. Draw {Cards:diff()} {Cards:plural:card|cards}.",
+  "ZED-RESISTANCE.title": "Resistance",
+
+  "ZED-SHOCK_ABSORPTION.description": "Gain {Block:diff()} [gold]Block[/gold] for each [gold]Discharge[/gold] performed this turn.",
+  "ZED-SHOCK_ABSORPTION.title": "Shock Absorption",
+
+  "ZED-SURGE_PROTECTOR.description": "Gain {Block:diff()} [gold]Block[/gold]. \nIf you have performed [gold]Discharge[/gold] this turn, this card costs 0{energyPrefix:energyIcons(1)}.",
+  "ZED-SURGE_PROTECTOR.title": "Surge Protector",
+
+  "ZED-BANTER.description": "Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-BANTER.title": "Banter",
+
+  "ZED-POWER_SUPPLY.description": "Consume all [gold]Charge[/gold]. Gain {VigorPower:diff()} [gold]Vigor[/gold] for each [gold]Charge[/gold] consumed.",
+  "ZED-POWER_SUPPLY.title": "Power Supply",
+
+  "ZED-LUCKY_DRAW.description": "{IfUpgraded:show:Upgrade and play|Play} a random 0{energyPrefix:energyIcons(1)} card from your [gold]Draw Pile[/gold].",
+  "ZED-LUCKY_DRAW.title": "Lucky Draw",
+
+  "ZED-COUNTER_ATTACK.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain [gold]Counter Attack[/gold].",
+  "ZED-COUNTER_ATTACK.title": "Counter Attack",
+
+  "ZED-POWER_GENERATOR.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain {Cards:diff()} [gold]Charge[/gold].",
+  "ZED-POWER_GENERATOR.title": "Power Generator",
+
+  "ZED-DEATH_TOLL.description": "Gain {Block:diff()} [gold]Block[/gold]. \nIf you have less than 50% HP, gain [gold]Block[/gold] {AdditionalTimes:diff()} additional {AdditionalTimes:plural:time|times}.",
+  "ZED-DEATH_TOLL.title": "Death Toll",
+
+  "ZED-DEATH_MATCH.description": "Gain {StrengthPower:diff()} [gold]Strength[/gold]. ALL enemies gain {EnemyStrength:diff()} [gold]Strength[/gold].",
+  "ZED-DEATH_MATCH.title": "Death Match",
+
+  "ZED-FINAL_SHOWDOWN.description": "Next turn, deal double damage. \nIf fighting an Elite or Boss, deal double damage this turn as well.",
+  "ZED-FINAL_SHOWDOWN.title": "Final Showdown",
+
+  "ZED-FOCUS_FIRE.description": "Apply {StaticPower:diff()} [gold]Static[/gold] and {VulnerablePower:diff()} [gold]Vulnerable[/gold]. \nIf there is only 1 enemy, {IfUpgraded:show:triple|double} the amount applied.",
+  "ZED-FOCUS_FIRE.title": "Focus Fire",
+
+  "ZED-EMERGENCY_EXIT.description": "Gain {BufferPower:diff()} [gold]Buffer[/gold]. Consume all [gold]Charge[/gold]. You cannot gain [gold]Charge[/gold] this turn.",
+  "ZED-EMERGENCY_EXIT.title": "Mr. Gency's Exit",
+
+  "ZED-POWER_SURGE.description": "This turn, [gold]Discharge[/gold] deals double damage.",
+  "ZED-POWER_SURGE.title": "Power Surge",
+
+  "ZED-SECOND_WIND.description": "Consume 3 [gold]Charge[/gold]. Immediately take an extra turn.",
+  "ZED-SECOND_WIND.title": "Second Wind",
+
+  "ZED-ALL_OUT_ATTACK.description": "Lose {StrengthLoss:diff()} [gold]Strength[/gold] this turn. All Attacks in your [gold]Hand[/gold] cost 0 {energyPrefix:energyIcons(1)} this turn.",
+  "ZED-ALL_OUT_ATTACK.title": "All-Out-Attack",
+
+  "ZED-ZOMBIE_REVIVAL.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold]. \nGain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Super Reincarnation Level[/gold].",
+  "ZED-ZOMBIE_REVIVAL.title": "Zombie Revival",
+
+  "ZED-STATIC_CHARGE.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold]. \nGain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Static[/gold] on ALL enemies.",
+  "ZED-STATIC_CHARGE.title": "Static Charge",
+
+  "ZED-DEATH_STRIKE.description": "Deal {CalculatedDamage:diff()} damage. \nDeal {CalculationExtra:diff()} additional damage for each [gold]Super Reincarnation Level[/gold].",
+  "ZED-DEATH_STRIKE.title": "Death Strike",
+
+  "ZED-CHEAP_SHOT.description": "Deal {Damage:diff()} damage. \nIf you have played a 0 {energyPrefix:energyIcons(1)} card this turn, this card costs 0 {energyPrefix:energyIcons(1)}.",
+  "ZED-CHEAP_SHOT.title": "Cheap Shot",
+
+  "ZED-ASSAULT_AND_BATTERY.description": "Deal {Damage:diff()} damage. \nIf the enemy has [gold]Static[/gold], gain {Energy:energyIcons()}.",
+  "ZED-ASSAULT_AND_BATTERY.title": "Assault and Battery",
+
+  "ZED-POLAR_OPPOSITE.description": "Deal {Damage:diff()} damage. \nGain 3 [gold]Charge[/gold].",
+  "ZED-POLAR_OPPOSITE.title": "Polar Opposite",
+
+  "ZED-CIRCUIT_BREAKER.description": "Deal {Damage:diff()} damage. \nCosts 1{energyPrefix:energyIcons(1)} less for each [gold]Charge[/gold].",
+  "ZED-CIRCUIT_BREAKER.title": "Circuit Breaker",
+
+  "ZED-NICK.description": "Deal {Damage:diff()} damage. \nIf this card deals 5 or more damage, hit {HitCount:diff()} times.",
+  "ZED-NICK.title": "Nick",
+
+  "ZED-MACH_PUNCH.description": "Deal {Damage:diff()} damage. \nIf this is the first card you play this turn, hit another time.",
+  "ZED-MACH_PUNCH.title": "Mach Punch",
+
+  "ZED-BEATDOWN.description": "Deal {Damage:diff()} damage. \nThis card costs 0{energyPrefix:energyIcons(1)} for the rest of combat.",
+  "ZED-BEATDOWN.title": "Beatdown",
+  
+  "ZED-SHOCK_THERAPY.description": "Deal {Damage:diff()} damage. \nApply {StaticPower:diff()} [gold]Static[/gold].",
+  "ZED-SHOCK_THERAPY.title": "Shock Therapy",
+
+  "ZED-DIRECT_CURRENT.description": "Deal {ExtraDamage:diff()} damage for each [gold]Charge[/gold] you currently have.",
+  "ZED-DIRECT_CURRENT.title": "Direct Current",
+
+  "ZED-PIERCING_THUNDER.description": "Deal {Damage:diff()} damage. \nDeal 50% more damage to enemies with [gold]Static[/gold]. \n{OverchargeIcon}: Double the bonus damage.",
+  "ZED-PIERCING_THUNDER.title": "Piercing Thunder",
+
+  "ZED-LIGHTNING_BLADE.description": "Deal {CalculatedDamage:diff()} damage. \nDeal {ExtraDamage:diff()} additional damage for each [gold]Static[/gold] on the enemy.",
+  "ZED-LIGHTNING_BLADE.title": "Lightning Blade",
+  
+  "ZED-CHAIN_LIGHTNING.description": "Deal {Damage:diff()} damage to ALL enemies. \n{OverchargeIcon}: [gold]Discharge[/gold] an additional time.",
+  "ZED-CHAIN_LIGHTNING.title": "Chain Lightning",
+
+  "ZED-LIGHTNING_STRIKE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times to random enemies. \n{OverchargeIcon}: Hit {AdditionalHits:diff()} additional {AdditionalHits:plural:time|times}.",
+  "ZED-LIGHTNING_STRIKE.title": "Lightning Strike",
+
+  "ZED-THUNDERSAULT.description": "Deal {Damage:diff()} damage. \nApply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-THUNDERSAULT.title": "Thundersault",
+
+  "ZED-KICKSTART.description": "Deal {Damage:diff()} damage. \nReturn a random 0{energyPrefix:energyIcons(1)} card from your [gold]Discard Pile[/gold] to your [gold]Hand[/gold].",
+  "ZED-KICKSTART.title": "Kickstart",
+
+  "ZED-BOLT_HAND_CRUSHER.description": "Exhaust {Cards:diff()} cards from your [gold]Hand[/gold]. Deal {Damage:diff()} damage. \n{OverchargeIcon}: Exhausting cards is optional.",
+  "ZED-BOLT_HAND_CRUSHER.title": "Bolt Hand Crusher",
+
+  "ZED-THUNDER_FORCE.description": "Deal {ExtraDamage:diff()} damage for each other card in your [gold]Hand[/gold].",
+  "ZED-THUNDER_FORCE.title": "Thunder Force",
+
+  "ZED-AFTERSHOCK.description": "Deal {Damage:diff()} damage. \nCan only be played if you have performed [gold]Discharge[/gold] this turn.",
+  "ZED-AFTERSHOCK.title": "Aftershock",
+
+  "ZED-LIGHTNING_ANNIHILATION.description": "Deal {Damage:diff()} damage. Apply {StaticPower:diff()} [gold]Static[/gold] and {VulnerablePower:diff()} [gold]Vulnerable[/gold]. \n{OverchargeIcon}: Hits ALL enemies.",
+  "ZED-LIGHTNING_ANNIHILATION.title": "Lightning Annihilation",
+
+  "ZED-LIGHTNING_VORTEX.description": "Deal {Damage:diff()} damage X times to ALL enemies. \n{OverchargeIcon}: Increase X by 1.",
+  "ZED-LIGHTNING_VORTEX.title": "Lightning Vortex",
+
+  "ZED-LIGHTNING_UPPERCUT.description": "Deal {Damage:diff()} damage. \nYour next Attack costs 0 {energyPrefix:energyIcons(1)}. \n{OverchargeIcon}: Your next Skill costs 0 {energyPrefix:energyIcons(1)}.",
+  "ZED-LIGHTNING_UPPERCUT.title": "Lightning Uppercut",
+
+  "ZED-SHORT_CIRCUIT.description": "Deal {CalculatedDamage:diff()} damage. \nDeal {ExtraDamage:diff()} additional damage for each [gold]Discharge[/gold] performed this combat.",
+  "ZED-SHORT_CIRCUIT.title": "Short Circuit",
+
+  "ZED-VORTEX_SLASH.description": "Deal {Damage:diff()} damage to ALL enemies. \nDoes not consume [gold]Charge[/gold] after [gold]Discharge[/gold].",
+  "ZED-VORTEX_SLASH.title": "Vortex Slash",
+
+  "ZED-VOLTAIC_SHOT.description": "Deal {Damage:diff()} damage. \n{OverchargeIcon}: Apply {StaticPower:diff()} [gold]Static[/gold] to ALL enemies.",
+  "ZED-VOLTAIC_SHOT.title": "Voltaic Shot",
+
+  "ZED-PLASMA_DRIVE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times to ALL enemies. \nRetain your [gold]Hand[/gold] this turn. \nNext turn, gain {Energy:energyIcons()}.",
+  "ZED-PLASMA_DRIVE.title": "Plasma Drive",
+
+  "ZED-Z_INFINITY.description": "Deal {Damage:diff()} damage {HitCount:diff()} times. \n{OverchargeIcon}: Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-Z_INFINITY.title": "Z Infinity",
+
+  "ZED-LAST_DAMNATION.description": "Deal {Damage:diff()} damage to ALL enemies. \nCosts 1{energyPrefix:energyIcons(1)} less for each [gold]Discharge[/gold] performed this combat.",
+  "ZED-LAST_DAMNATION.title": "Last Damnation",
+
+  "ZED-TRIPLE_FLURRY.description": "Deal {Damage:diff()} damage {HitCount:diff()} times. \nDraw {Cards:diff()} {Cards:plural:card|cards}.",
+  "ZED-TRIPLE_FLURRY.title": "Triple Flurry"
 }

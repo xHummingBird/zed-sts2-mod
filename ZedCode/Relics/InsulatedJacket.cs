@@ -1,6 +1,9 @@
-﻿namespace Zed.ZedCode.Relics;
+﻿using MegaCrit.Sts2.Core.Entities.Relics;
 
-public class InsulatedJacket
+namespace Zed.ZedCode.Relics;
+
+public sealed class InsulatedJacket : ZedRelic
 {
-    
+    public override RelicRarity Rarity =>
+        RelicRarity.Rare;
 }

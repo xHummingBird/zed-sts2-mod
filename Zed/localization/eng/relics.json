@@ -1,3 +1,45 @@
 {
+  "ZED-ZEDS_KNUCKLE.description": "Whenever you play an Attack, gain 1 [gold]Charge[/gold]. At 3 Charge, become [gold]Overcharged[/gold].",
+  "ZED-ZEDS_KNUCKLE.flavor": "A battered knuckle still crackling with demonic energy.",
+  "ZED-ZEDS_KNUCKLE.title": "Zed's Knuckle",
   
+  "ZED-THUNDER_FIST_RELIC.description": "[gold]Discharge[/gold] deals 3 times damage to enemies with [gold]Static[/gold] instead of 2 times.",
+  "ZED-THUNDER_FIST_RELIC.flavor": "A whole lot of thunder.",
+  "ZED-THUNDER_FIST_RELIC.title": "Mjollnir",
+
+  "ZED-ZEDS_HEART.description": "Upon death, restore 50% of your Max HP instead. If this activates, gain 1 [gold]Super Reincarnation Level[/gold] after combat. Refreshes at Rest Sites and after defeating Elites or Bosses. You can no longer [gold]Reincarnate[/gold] at [gold]Super Reincarnation Level[/gold] 10",
+  "ZED-ZEDS_HEART.flavor": "Death is just another way to level up.",
+  "ZED-ZEDS_HEART.title": "Zed's Heart",
+  
+  "ZED-TRAPEZOHEDRON.title": "Trapezohedron",
+  "ZED-TRAPEZOHEDRON.description": "At the start of combat, gain 1 [gold]Strength[/gold] and 1 [gold]Dexterity[/gold]. During Elite and Boss combats, gain 1 additional [gold]Strength[/gold] and [gold]Dexterity[/gold].",
+  "ZED-TRAPEZOHEDRON.flavor": "A mysterious artifact radiating immense power.",
+
+  "ZED-BIEKOS_BOW.title": "Bieko's Bow",
+  "ZED-BIEKOS_BOW.description": "Whenever you become [gold]Overcharged[/gold], gain 5 [gold]Block[/gold].",
+  "ZED-BIEKOS_BOW.flavor": "A treasured accessory belonging to a loyal companion.",
+
+  "ZED-BROKEN_ANTENNA.title": "Broken Antenna",
+  "ZED-BROKEN_ANTENNA.description": "At the start of combat, apply 1 [gold]Static[/gold] to ALL enemies.",
+  "ZED-BROKEN_ANTENNA.flavor": "Even broken, it still conducts electricity.",
+
+  "ZED-INSULATED_JACKET.title": "Insulated Jacket",
+  "ZED-INSULATED_JACKET.description": "Enemies with [gold]Static[/gold] deal 30% less damage instead of 15%.",
+  "ZED-INSULATED_JACKET.flavor": "Protection against even the fiercest electrical storms.",
+
+  "ZED-GODSLAYER.title": "Godslayer",
+  "ZED-GODSLAYER.description": "Deal 25% more damage to enemies with [gold]Static[/gold].",
+  "ZED-GODSLAYER.flavor": "A weapon forged to bring down gods.",
+
+  "ZED-LIGHTNING_CORE.title": "Lightning Core",
+  "ZED-LIGHTNING_CORE.description": "[gold]Discharge[/gold] deals 1 additional damage.",
+  "ZED-LIGHTNING_CORE.flavor": "A concentrated source of electrical energy.",
+
+  "ZED-CERBERUS_COLLAR.title": "Cerberus' Collar",
+  "ZED-CERBERUS_COLLAR.description": "At the start of combat, gain [gold]Block[/gold] equal to your [gold]Super Reincarnation Level[/gold]. During Elite and Boss combats, also gain [gold]Vigor[/gold] equal to that level.",
+  "ZED-CERBERUS_COLLAR.flavor": "A reminder of a faithful friend.",
+
+  "ZED-CERBERUS_SUIT.title": "Cerberus Suit",
+  "ZED-CERBERUS_SUIT.description": "At the start of combat, add 2 random 0-cost cards to your Hand from your [gold]Draw Pile[/gold].",
+  "ZED-CERBERUS_SUIT.flavor": "Comfortable, adorable, and surprisingly effective."
 }

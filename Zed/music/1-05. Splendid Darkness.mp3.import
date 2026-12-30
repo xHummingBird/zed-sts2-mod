@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3gh43eup2o0a"
+path="res://.godot/imported/1-05. Splendid Darkness.mp3-1d8341a39596597b7a3acdb5ad5505a0.mp3str"
+
+[deps]
+
+source_file="res://Zed/music/1-05. Splendid Darkness.mp3"
+dest_files=["res://.godot/imported/1-05. Splendid Darkness.mp3-1d8341a39596597b7a3acdb5ad5505a0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

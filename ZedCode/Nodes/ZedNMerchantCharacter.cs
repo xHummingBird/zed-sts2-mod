@@ -1,7 +1,7 @@
 using MegaCrit.Sts2.Core.Nodes.Screens.Shops;
 
-namespace Zidane.ZidaneCode.Nodes;
+namespace Zed.ZedCode.Nodes;
 
-public partial class ZidaneNMerchantCharacter : NMerchantCharacter
+public partial class ZedNMerchantCharacter : NMerchantCharacter
 {
 }

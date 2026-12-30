@@ -1,0 +1,7 @@
+res://Zed/scenes/vfx.tscn
+res://Zed/localization/eng/cards.json
+res://Zed/scenes/kyo_rest_site.tscn
+res://Zed/scenes/selection_reticle.tscn
+res://Zed/scenes/zed_rest_site.tscn
+res://Zed/scenes/zed_merchant.tscn
+res://ZedCode/Nodes/ZedNRestSiteCharacter.cs

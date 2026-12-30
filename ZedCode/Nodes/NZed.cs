@@ -1,7 +1,7 @@
 ﻿using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace Zidane.ZidaneCode.Nodes;
+namespace Zed.ZedCode.Nodes;
 
-public partial class NZidane : NCreatureVisuals
+public partial class NZed : NCreatureVisuals
 {
 }

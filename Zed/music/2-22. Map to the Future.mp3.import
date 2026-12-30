@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dke4woy34kw3h"
+path="res://.godot/imported/2-22. Map to the Future.mp3-a2ed96c056ce96607b3ba6b35e72709b.mp3str"
+
+[deps]
+
+source_file="res://Zed/music/2-22. Map to the Future.mp3"
+dest_files=["res://.godot/imported/2-22. Map to the Future.mp3-a2ed96c056ce96607b3ba6b35e72709b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

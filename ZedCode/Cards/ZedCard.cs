@@ -4,6 +4,7 @@ using BaseLib.Utils;
 using Zed.ZedCode.Character;
 using Zed.ZedCode.Extensions;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Localization;
 
 namespace Zed.ZedCode.Cards;
 
@@ -21,6 +22,20 @@ public abstract class ZedCard(int cost, CardType type, CardRarity rarity, Target
     //Smaller variant of normalart: 250x190
 
     //Uses card_portraits/card_name.png as image path. These should be smaller images.
-    public override string PortraitPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
-    public override string BetaPortraitPath => $"beta/{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();
+    public override string PortraitPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigCardImagePath();
+    public override string BetaPortraitPath => $"beta/{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigCardImagePath();
+    
+    protected override void AddExtraArgsToDescription(
+        LocString description)
+    {
+        base.AddExtraArgsToDescription(description);
+
+        description.Add(
+            "OverchargeIcon",
+            "[img]res://Zed/images/charui/overcharge_icon.png[/img]");
+
+        description.Add(
+            "ChargeIcon",
+            "[img]res://Zed/images/charui/charge_icon.png[/img]");
+    }
 }

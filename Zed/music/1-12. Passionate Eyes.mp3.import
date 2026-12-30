@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1o28lu0dlbr5"
+path="res://.godot/imported/1-12. Passionate Eyes.mp3-ec042f3700e44fc719eb5c26c54925c3.mp3str"
+
+[deps]
+
+source_file="res://Zed/music/1-12. Passionate Eyes.mp3"
+dest_files=["res://.godot/imported/1-12. Passionate Eyes.mp3-ec042f3700e44fc719eb5c26c54925c3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

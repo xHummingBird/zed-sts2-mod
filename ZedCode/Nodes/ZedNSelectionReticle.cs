@@ -1,7 +1,7 @@
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace Zidane.ZidaneCode.Nodes;
+namespace Zed.ZedCode.Nodes;
 
-public partial class ZidaneNSelectionReticle : NSelectionReticle
+public partial class ZedNSelectionReticle : NSelectionReticle
 {
 }

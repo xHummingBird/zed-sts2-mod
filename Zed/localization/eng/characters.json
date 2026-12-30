@@ -1,3 +1,16 @@
 {
-  
+  "ZED-ZED.aromaPrinciple": "A determined zombie who refuses to stay dead.",
+  "ZED-ZED.banter.alive.endTurnPing": "Hey! You done yet?",
+  "ZED-ZED.banter.dead.endTurnPing": "...",
+  "ZED-ZED.cardsModifierDescription": "Zed cards will now appear in rewards and shops.",
+  "ZED-ZED.cardsModifierTitle": "Zed Cards",
+  "ZED-ZED.description": "A zombie fueled by defiance and Super Reincarnation. Build [gold]Charge[/gold] through relentless attacks, gain [gold]Overcharge[/gold], and grow stronger after every [gold]Reincarnation[/gold].",
+  "ZED-ZED.eventDeathPrevention": "You think that's enough to kill me?!",
+  "ZED-ZED.goldMonologue": "Heh. Not bad!",
+  "ZED-ZED.possessiveAdjective": "his",
+  "ZED-ZED.pronounObject": "him",
+  "ZED-ZED.pronounPossessive": "his",
+  "ZED-ZED.pronounSubject": "he",
+  "ZED-ZED.title": "Zombie Zed",
+  "ZED-ZED.titleObject": "Zombie Zed"
 }

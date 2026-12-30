@@ -1,6 +1,8 @@
-﻿namespace Zed.ZedCode.Relics;
+﻿using MegaCrit.Sts2.Core.Entities.Relics;
 
-public class ThunderFistRelic
+namespace Zed.ZedCode.Relics;
+
+public class ThunderFistRelic : OverchargeRelicBase
 {
-    
+    public override RelicRarity Rarity => RelicRarity.Starter;
 }

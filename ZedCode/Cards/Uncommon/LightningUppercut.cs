@@ -79,7 +79,7 @@ public class LightningUppercut()
                     ownerCreature,
                     target,
                     0.2f,
-                    120f,
+                    200f,
                     false,
                     "uppercut");
 

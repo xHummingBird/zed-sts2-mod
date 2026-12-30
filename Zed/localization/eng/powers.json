@@ -1,3 +1,85 @@
 {
+  "ZED-OVERCHARGE_POWER.description": "Whenever you play an Attack, [gold]Discharge[/gold] for damage to ALL enemies equal to your current Charge, then lose 1 Charge.",
+  "ZED-OVERCHARGE_POWER.smartDescription": "Whenever you play an Attack, [gold]Discharge[/gold] for damage to ALL enemies equal to your current Charge [gold]({Amount})[/gold], then lose 1 [gold]Charge[/gold].",
+  "ZED-OVERCHARGE_POWER.title": "Overcharge",
+
+  "ZED-STATIC_POWER.description": "Static creatures deal [blue]15%[/blue] less damage with Attacks and take double damage from [gold]Discharge[/gold].",
+  "ZED-STATIC_POWER.smartDescription": "Attacks deal [blue]15%[/blue] less damage for [blue]{Amount}[/blue] {Amount:plural:turn|turns}. [gold]Discharge[/gold] deals double damage.",
+  "ZED-STATIC_POWER.title": "Static",
   
+  "ZED-CHARGE_NEXT_TURN_POWER.description": "At the start of your next turn, gain [blue]3[/blue] [gold]Charge[/gold].",
+  "ZED-CHARGE_NEXT_TURN_POWER.smartDescription": "At the start of your next turn, gain [blue]{Amount}[/blue] [gold]Charge[/gold].",
+  "ZED-CHARGE_NEXT_TURN_POWER.title": "Charge Next Turn",
+
+  "ZED-OVERCLOCK_POWER.description": "[gold]Discharge[/gold] does not consume [gold]Charge[/gold] this turn. Lose all [gold]Charge[/gold] at the end of your turn.",
+  "ZED-OVERCLOCK_POWER.smartDescription": "[gold]Discharge[/gold] does not consume [gold]Charge[/gold] this turn. Lose all [gold]Charge[/gold] at the end of your turn.",
+  "ZED-OVERCLOCK_POWER.title": "Overclock",
+  
+  "ZED-COUNTER_ATTACK_POWER.description": "When attacked, deal damage back to the attacker.",
+  "ZED-COUNTER_ATTACK_POWER.smartDescription": "When attacked, deal damage back to the attacker for [blue]{Amount}[/blue] {Amount:plural:turn|turns}.",
+  "ZED-COUNTER_ATTACK_POWER.title": "Counter Attack",
+
+  "ZED-FINAL_SHOWDOWN_POWER.description": "At the start of your next turn, deal double damage.",
+  "ZED-FINAL_SHOWDOWN_POWER.smartDescription": "At the start of your next turn, deal double damage.",
+  "ZED-FINAL_SHOWDOWN_POWER.title": "Final Showdown",
+
+  "ZED-NO_CHARGE_POWER.description": "Cannot gain [gold]Charge[/gold] this turn.",
+  "ZED-NO_CHARGE_POWER.smartDescription": "Cannot gain [gold]Charge[/gold] this turn.",
+  "ZED-NO_CHARGE_POWER.title": "No Charge",
+
+  "ZED-POWER_SURGE_POWER.description": "[gold]Discharge[/gold] deals double damage this turn.",
+  "ZED-POWER_SURGE_POWER.smartDescription": "[gold]Discharge[/gold] deals double damage this turn.",
+  "ZED-POWER_SURGE_POWER.title": "Power Surge",
+
+  "ZED-TENACITY_POWER.description": "While [gold]Overcharged[/gold], deal 25% more damage.",
+  "ZED-TENACITY_POWER.smartDescription": "While [gold]Overcharged[/gold], deal [blue]{Amount}%[/blue] more damage.",
+  "ZED-TENACITY_POWER.title": "Tenacity",
+
+  "ZED-GOD_KILLER_POWER.description": "Deal 25% more damage to enemies with at least twice as much Max HP.",
+  "ZED-GOD_KILLER_POWER.smartDescription": "Deal [blue]{Amount}%[/blue] more damage to enemies with at least twice as much Max HP.",
+  "ZED-GOD_KILLER_POWER.title": "God Killer",
+
+  "ZED-FEEDBACK_LOOP_POWER.description": "Increase [gold]Discharge[/gold] damage by 1.",
+  "ZED-FEEDBACK_LOOP_POWER.smartDescription": "Increase [gold]Discharge[/gold] damage by [blue]{Amount}[/blue].",
+  "ZED-FEEDBACK_LOOP_POWER.title": "Feedback Loop",
+
+  "ZED-POSITIVE_FEEDBACK_POWER.description": "Whenever you apply [gold]Static[/gold], draw 1 card.",
+  "ZED-POSITIVE_FEEDBACK_POWER.smartDescription": "Whenever you apply [gold]Static[/gold], draw [blue]{Amount}[/blue] {Amount:plural:card|cards}.",
+  "ZED-POSITIVE_FEEDBACK_POWER.title": "Positive Feedback",
+
+  "ZED-FURY_POWER.description": "Whenever you gain [gold]Overcharge[/gold], gain 1 [gold]Strength[/gold].",
+  "ZED-FURY_POWER.smartDescription": "Whenever you gain [gold]Overcharge[/gold], gain [blue]{Amount}[/blue] [gold]Strength[/gold].",
+  "ZED-FURY_POWER.title": "Fury",
+
+  "ZED-RESIDUAL_ENERGY_POWER.description": "Whenever you gain [gold]Overcharge[/gold], deal 7 damage to ALL enemies.",
+  "ZED-RESIDUAL_ENERGY_POWER.smartDescription": "Whenever you gain [gold]Overcharge[/gold], deal [blue]{Amount}[/blue] damage to ALL enemies.",
+  "ZED-RESIDUAL_ENERGY_POWER.title": "Residual Energy",
+
+  "ZED-REBOUND_POWER.description": "The first time you play a 0-cost card each turn, return it to your [gold]Hand[/gold].",
+  "ZED-REBOUND_POWER.smartDescription": "The first [blue]{Amount}[/blue] {Amount:plural:time|times} you play a 0-cost card each turn, return it to your [gold]Hand[/gold].",
+  "ZED-REBOUND_POWER.title": "Rebound",
+
+  "ZED-STATIC_FIELD_POWER.description": "Whenever you apply [gold]Static[/gold], gain 3 [gold]Block[/gold].",
+  "ZED-STATIC_FIELD_POWER.smartDescription": "Whenever you apply [gold]Static[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+  "ZED-STATIC_FIELD_POWER.title": "Static Field",
+
+  "ZED-RETRIBUTION_POWER.description": "0-cost cards deal 2 additional damage. Double the additional damage against Elites and Bosses.",
+  "ZED-RETRIBUTION_POWER.smartDescription": "0-cost cards deal [blue]{Amount}[/blue] additional damage. Double the additional damage against Elites and Bosses.",
+  "ZED-RETRIBUTION_POWER.title": "Retribution",
+
+  "ZED-HYPERACTIVE_POWER.description": "Draw 1 additional card each turn.",
+  "ZED-HYPERACTIVE_POWER.smartDescription": "Draw [blue]{Amount}[/blue] additional {Amount:plural:card|cards} each turn.",
+  "ZED-HYPERACTIVE_POWER.title": "Hyperactive",
+
+  "ZED-ZERO_HOUR_POWER.description": "At the start of your turn, add a random 0-cost card into your [gold]Hand[/gold]. It gains [gold]Exhaust[/gold].",
+  "ZED-ZERO_HOUR_POWER.smartDescription": "At the start of your turn, add [blue]{Amount}[/blue] random 0-cost {Amount:plural:card|cards} into your [gold]Hand[/gold]. {Amount:plural:It|They} gain [gold]Exhaust[/gold].",
+  "ZED-ZERO_HOUR_POWER.title": "Zero Hour",
+
+  "ZED-CRITICAL_VOLTAGE_POWER.description": "Deal 25% more damage to enemies with [gold]Static[/gold].",
+  "ZED-CRITICAL_VOLTAGE_POWER.smartDescription": "Deal [blue]{Amount}%[/blue] more damage to enemies with [gold]Static[/gold].",
+  "ZED-CRITICAL_VOLTAGE_POWER.title": "Critical Voltage",
+
+  "ZED-CHANGER_OF_FATE_POWER.description": "Gain {energyPrefix:energyIcons(1)} at the start of each turn.",
+  "ZED-CHANGER_OF_FATE_POWER.smartDescription": "Gain {Amount:energyIcons()} at the start of each turn.",
+  "ZED-CHANGER_OF_FATE_POWER.title": "Changer of Fate"
 }

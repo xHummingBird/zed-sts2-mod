@@ -1,6 +1,12 @@
-﻿namespace Zed.ZedCode.Powers;
+﻿using MegaCrit.Sts2.Core.Entities.Powers;
 
-public class FeedbackLoopPower
+namespace Zed.ZedCode.Powers;
+
+public sealed class FeedbackLoopPower : ZedPower
 {
-    
+    public override PowerType Type =>
+        PowerType.Buff;
+
+    public override PowerStackType StackType =>
+        PowerStackType.Counter;
 }

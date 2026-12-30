@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ckpw1efuptn54"
+path="res://.godot/imported/charged_thunder (2).wav-aaaaacc64a879fb12e3725c63fb60b8f.sample"
+
+[deps]
+
+source_file="res://Zed/sfx/from_killia/charged_thunder (2).wav"
+dest_files=["res://.godot/imported/charged_thunder (2).wav-aaaaacc64a879fb12e3725c63fb60b8f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
