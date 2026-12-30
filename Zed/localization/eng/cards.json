@@ -202,6 +202,7 @@
 
   "ZED-BOLT_HAND_CRUSHER.description": "Exhaust {Cards:diff()} cards from your [gold]Hand[/gold]. \nDeal {Damage:diff()} damage. \n{OverchargeIcon}: Exhausting cards is optional.",
   "ZED-BOLT_HAND_CRUSHER.title": "Bolt Hand Crusher",
+  "ZED-BOLT_HAND_CRUSHER.selectionScreenPrompt": "Choose cards to Exhaust.",
 
   "ZED-THUNDER_FORCE.description": "Deal {ExtraDamage:diff()} damage for each other card in your [gold]Hand[/gold].",
   "ZED-THUNDER_FORCE.title": "Thunder Force",
