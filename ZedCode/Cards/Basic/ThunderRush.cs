@@ -21,6 +21,9 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
         new PowerVar<VulnerablePower>(1)
     ];
     
+    protected override bool ShouldGlowGoldInternal =>
+        Owner?.Creature?.HasPower<OverchargePower>() == true;
+    
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         HoverTipFactory.FromPower<OverchargePower>(),

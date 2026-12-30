@@ -1,7 +1,11 @@
-﻿using BaseLib.Utils;
+﻿using System.Collections.Generic;
+using System.Threading.Tasks;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 using Zed.ZedCode.Relics;
 
@@ -13,11 +17,26 @@ public class ShockAbsorption() : ZedCard(
     CardRarity.Uncommon,
     TargetType.Self)
 {
+    private const string CalculatedHitsKey =
+        "CalculatedHits";
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new BlockVar(
             3m,
-            ValueProp.Move)
+            ValueProp.Move),
+
+        new CalculationBaseVar(0m),
+
+        new CalculationExtraVar(1m),
+
+        new CalculatedHitCountVar(
+                CalculatedHitsKey)
+            .WithMultiplier(
+                (CardModel card, Creature? _) =>
+                    OverchargeRelicBase
+                        .GetForPlayer(card.Owner)?
+                        .DischargesThisTurn ?? 0)
     ];
 
     protected override bool ShouldGlowGoldInternal =>
@@ -30,13 +49,11 @@ public class ShockAbsorption() : ZedCard(
         CardPlay play)
     {
         int discharges =
-            OverchargeRelicBase
-                .GetForPlayer(Owner)?
-                .DischargesThisTurn ?? 0;
+            (int)((CalculatedVar)
+                DynamicVars[CalculatedHitsKey])
+            .Calculate(Owner.Creature);
 
-        for (int i = 0;
-             i < discharges;
-             i++)
+        for (int i = 0; i < discharges; i++)
         {
             await CommonActions.CardBlock(
                 this,
@@ -46,7 +63,6 @@ public class ShockAbsorption() : ZedCard(
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Block.UpgradeValueBy(
-            1m);
+        DynamicVars.Block.UpgradeValueBy(1m);
     }
 }

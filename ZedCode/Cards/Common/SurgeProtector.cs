@@ -1,4 +1,6 @@
-﻿using BaseLib.Utils;
+﻿using System.Collections.Generic;
+using System.Threading.Tasks;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -21,13 +23,30 @@ public class SurgeProtector() : ZedCard(
             ValueProp.Move)
     ];
 
-    protected override bool ShouldGlowGoldInternal =>
-        HasDischargedThisTurn;
-
     private bool HasDischargedThisTurn =>
         OverchargeRelicBase
             .GetForPlayer(Owner)?
             .DischargesThisTurn > 0;
+
+    protected override bool ShouldGlowGoldInternal =>
+        HasDischargedThisTurn;
+
+    public override bool TryModifyEnergyCostInCombatLate(
+        CardModel card,
+        decimal originalCost,
+        out decimal modifiedCost)
+    {
+        modifiedCost = originalCost;
+
+        if (card != this)
+            return false;
+
+        if (!HasDischargedThisTurn)
+            return false;
+
+        modifiedCost = 0m;
+        return true;
+    }
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -36,31 +55,6 @@ public class SurgeProtector() : ZedCard(
         await CommonActions.CardBlock(
             this,
             play);
-    }
-
-    public override Task AfterCardEnteredCombat(
-        CardModel card)
-    {
-        if (card != this)
-            return Task.CompletedTask;
-
-        if (!HasDischargedThisTurn)
-            return Task.CompletedTask;
-
-        ReduceCost();
-
-        return Task.CompletedTask;
-    }
-
-    public void OnDischargePerformed()
-    {
-        ReduceCost();
-    }
-
-    private void ReduceCost()
-    {
-        EnergyCost.SetThisTurn(
-            0);
     }
 
     protected override void OnUpgrade()

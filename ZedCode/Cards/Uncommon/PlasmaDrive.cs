@@ -199,7 +199,8 @@ public class PlasmaDrive()
                             await WaitUntil(timer, 900);
 
                             await secondDash;
-
+                            SfxCmd.Play(
+                                "res://Zed/sfx/sword_hit.wav");
                             foreach (var enemy in CombatState.HittableEnemies)
                             {
                                 zed.PlayVfxOnTarget(

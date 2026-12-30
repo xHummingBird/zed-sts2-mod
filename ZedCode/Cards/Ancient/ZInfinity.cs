@@ -193,6 +193,9 @@ public class ZInfinity()
 
                             // SECOND IMPACT - 900MS
                             await WaitUntil(timer, 900);
+                            
+                            SfxCmd.Play(
+                                "res://Zed/sfx/sword_hit.wav");
 
                             await secondDash;
 

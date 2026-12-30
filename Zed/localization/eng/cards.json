@@ -77,7 +77,7 @@
   "ZED-WIRE_TRANSFER.description": "Apply {StaticPower:diff()} [gold]Static[/gold] to ALL enemies.",
   "ZED-WIRE_TRANSFER.title": "Thunderous Beat",
 
-  "ZED-SHOCK_BARRIER.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {StaticPower:diff()} [gold]Static[/gold].",
+  "ZED-SHOCK_BARRIER.description": "Gain {Block:diff()} [gold]Block[/gold]. \nApply {StaticPower:diff()} [gold]Static[/gold].",
   "ZED-SHOCK_BARRIER.title": "Shock Barrier",
 
   "ZED-POWER_TRIP.description": "Gain [gold]Strength[/gold] equal to your current {ChargeIcon} this turn.",
@@ -98,11 +98,11 @@
   "ZED-SHOCK_FRENZY.description": "{IfUpgraded:show:Upgrade and put|Put} all 0{energyPrefix:energyIcons(1)} cards from your [gold]Draw Pile[/gold] and [gold]Discard Pile[/gold] into your [gold]Hand[/gold].",
   "ZED-SHOCK_FRENZY.title": "Shock Frenzy",
 
-  "ZED-RESISTANCE.description": "Gain {Block:diff()} [gold]Block[/gold]. Draw {Cards:diff()} {Cards:plural:card|cards}.",
+  "ZED-RESISTANCE.description": "Gain {Block:diff()} [gold]Block[/gold]. \nDraw {Cards:diff()} {Cards:plural:card|cards}.",
   "ZED-RESISTANCE.title": "Resistance",
-
-  "ZED-SHOCK_ABSORPTION.description": "Gain {Block:diff()} [gold]Block[/gold] for each [gold]Discharge[/gold] performed this turn.",
+  
   "ZED-SHOCK_ABSORPTION.title": "Shock Absorption",
+  "ZED-SHOCK_ABSORPTION.description": "Gain {Block:diff()} [gold]Block[/gold] for each [gold]Discharge[/gold] performed this turn.{InCombat:\n(Gain [gold]Block[/gold] {CalculatedHits:diff()} {CalculatedHits:plural:time|times})|}",
 
   "ZED-SURGE_PROTECTOR.description": "Gain {Block:diff()} [gold]Block[/gold]. \nIf you have performed [gold]Discharge[/gold] this turn, this card costs 0{energyPrefix:energyIcons(1)}.",
   "ZED-SURGE_PROTECTOR.title": "Surge Protector",
@@ -116,7 +116,7 @@
   "ZED-LUCKY_DRAW.description": "{IfUpgraded:show:Upgrade and play|Play} a random 0{energyPrefix:energyIcons(1)} card from your [gold]Draw Pile[/gold].",
   "ZED-LUCKY_DRAW.title": "Lucky Draw",
 
-  "ZED-COUNTER_ATTACK.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain [gold]Counter Attack[/gold].",
+  "ZED-COUNTER_ATTACK.description": "Gain {Block:diff()} [gold]Block[/gold]. \nThis turn, return blocked damage back to the attacker.",
   "ZED-COUNTER_ATTACK.title": "Counter Attack",
 
   "ZED-POWER_GENERATOR.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain {Cards:diff()} {ChargeIcon}.",

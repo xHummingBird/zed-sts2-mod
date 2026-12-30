@@ -23,6 +23,8 @@ public class ChainLightning()
     [
         new DamageVar(3, ValueProp.Move)
     ];
+    
+    
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
