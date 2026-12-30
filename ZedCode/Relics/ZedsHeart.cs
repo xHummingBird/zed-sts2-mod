@@ -14,6 +14,7 @@ using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Saves.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
+using Zed.ZedCode.Extensions;
 using Zed.ZedCode.Mechanics;
 
 namespace Zed.ZedCode.Relics;
@@ -425,7 +426,7 @@ public class ZedsHeart : ZedRelic
         var ownerCreature = Owner.Creature;
 
         Flash();
-
+        AudioHelper.PlayRandomTransform();
         zed.PlayAnimation(
             ownerCreature,
             "transform"
