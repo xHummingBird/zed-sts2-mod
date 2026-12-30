@@ -86,6 +86,6 @@ public static class AudioHelper
         if (!ZedConfig.EnableVoice)
             return;
         int index = rng.Next(pool.Length);
-        SfxCmd.Play(pool[index], 0.8f);
+        SfxCmd.Play(pool[index], 0.9f);
     }
 }

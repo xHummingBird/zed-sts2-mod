@@ -96,6 +96,7 @@ public class PiercingThunder()
                 target,
                 "res://Zed/scenes/vfx.tscn",
                 "thunder_rush_hit");
+            SfxCmd.Play("res://Zed/sfx/sword_hit.wav");
 
             await CommonActions.CardAttack(this, target)
                 .Execute(choiceContext);

@@ -119,13 +119,13 @@
   "ZED-COUNTER_ATTACK.description": "Gain {Block:diff()} [gold]Block[/gold]. \nThis turn, return blocked damage back to the attacker.",
   "ZED-COUNTER_ATTACK.title": "Counter Attack",
 
-  "ZED-POWER_GENERATOR.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain {Cards:diff()} {ChargeIcon}.",
+  "ZED-POWER_GENERATOR.description": "Gain {Block:diff()} [gold]Block[/gold]. \nGain {Cards:diff()} {ChargeIcon}.",
   "ZED-POWER_GENERATOR.title": "Power Generator",
 
   "ZED-DEATH_TOLL.description": "Gain {Block:diff()} [gold]Block[/gold]. \nIf you have less than 50% HP, gain [gold]Block[/gold] {AdditionalTimes:diff()} additional {AdditionalTimes:plural:time|times}.",
   "ZED-DEATH_TOLL.title": "Death Toll",
 
-  "ZED-DEATH_MATCH.description": "Gain {StrengthPower:diff()} [gold]Strength[/gold]. ALL enemies gain {EnemyStrength:diff()} [gold]Strength[/gold].",
+  "ZED-DEATH_MATCH.description": "Gain {StrengthPower:diff()} [gold]Strength[/gold]. \nALL enemies gain {EnemyStrength:diff()} [gold]Strength[/gold].",
   "ZED-DEATH_MATCH.title": "Death Match",
 
   "ZED-FINAL_SHOWDOWN.description": "Next turn, deal double damage. \nIf fighting an Elite or Boss, deal double damage this turn as well.",
@@ -134,16 +134,16 @@
   "ZED-FOCUS_FIRE.description": "Apply {StaticPower:diff()} [gold]Static[/gold] and {VulnerablePower:diff()} [gold]Vulnerable[/gold]. \nIf there is only 1 enemy, {IfUpgraded:show:triple|double} the amount applied.",
   "ZED-FOCUS_FIRE.title": "Focus Fire",
 
-  "ZED-EMERGENCY_EXIT.description": "Gain {BufferPower:diff()} [gold]Buffer[/gold]. Consume all {ChargeIcon}. You cannot gain {ChargeIcon} this turn.",
+  "ZED-EMERGENCY_EXIT.description": "Gain {BufferPower:diff()} [gold]Buffer[/gold]. \nConsume all {ChargeIcon}. \nYou cannot gain {ChargeIcon} this turn.",
   "ZED-EMERGENCY_EXIT.title": "Mr. Gency's Exit",
 
   "ZED-POWER_SURGE.description": "This turn, [gold]Discharge[/gold] deals double damage.",
   "ZED-POWER_SURGE.title": "Power Surge",
 
-  "ZED-SECOND_WIND.description": "Consume 3 {ChargeIcon}. Immediately take an extra turn.",
+  "ZED-SECOND_WIND.description": "Consume 3 {ChargeIcon}. \nImmediately take an extra turn.",
   "ZED-SECOND_WIND.title": "Second Wind",
 
-  "ZED-ALL_OUT_ATTACK.description": "Lose {StrengthLoss:diff()} [gold]Strength[/gold] this turn. All Attacks in your [gold]Hand[/gold] cost 0 {energyPrefix:energyIcons(1)} this turn.",
+  "ZED-ALL_OUT_ATTACK.description": "Lose {StrengthLoss:diff()} [gold]Strength[/gold] this turn. \nAll Attacks in your [gold]Hand[/gold] cost 0 {energyPrefix:energyIcons(1)} this turn.",
   "ZED-ALL_OUT_ATTACK.title": "All-Out-Attack",
 
   "ZED-ZOMBIE_REVIVAL.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold]. \nGain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Super Reincarnation Level[/gold].",
@@ -200,7 +200,7 @@
   "ZED-KICKSTART.description": "Deal {Damage:diff()} damage. \nReturn a random 0{energyPrefix:energyIcons(1)} card from your [gold]Discard Pile[/gold] to your [gold]Hand[/gold].",
   "ZED-KICKSTART.title": "Kickstart",
 
-  "ZED-BOLT_HAND_CRUSHER.description": "Exhaust {Cards:diff()} cards from your [gold]Hand[/gold]. Deal {Damage:diff()} damage. \n{OverchargeIcon}: Exhausting cards is optional.",
+  "ZED-BOLT_HAND_CRUSHER.description": "Exhaust {Cards:diff()} cards from your [gold]Hand[/gold]. \nDeal {Damage:diff()} damage. \n{OverchargeIcon}: Exhausting cards is optional.",
   "ZED-BOLT_HAND_CRUSHER.title": "Bolt Hand Crusher",
 
   "ZED-THUNDER_FORCE.description": "Deal {ExtraDamage:diff()} damage for each other card in your [gold]Hand[/gold].",
