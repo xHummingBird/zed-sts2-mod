@@ -78,6 +78,10 @@
   "ZED-CRITICAL_VOLTAGE_POWER.description": "Deal 25% more damage to enemies with [gold]Static[/gold].",
   "ZED-CRITICAL_VOLTAGE_POWER.smartDescription": "Deal [blue]{Amount}%[/blue] more damage to enemies with [gold]Static[/gold].",
   "ZED-CRITICAL_VOLTAGE_POWER.title": "Critical Voltage",
+  
+  "ZED-SUNDER_POWER.title": "Sunder",
+  "ZED-SUNDER_POWER.description": "Takes 20% more [gold]Attack[/gold] damage. Elites and Bosses take 40% more instead.",
+  "ZED-SUNDER_POWER.smartDescription": "Takes 20% more [gold]Attack[/gold] damage for [blue]{Amount}[/blue] {Amount:plural:turn|turns}. Elites and Bosses take 40% more instead.",
 
   "ZED-CHANGER_OF_FATE_POWER.description": "Gain {energyPrefix:energyIcons(1)} at the start of each turn.",
   "ZED-CHANGER_OF_FATE_POWER.smartDescription": "Gain {Amount:energyIcons()} at the start of each turn.",

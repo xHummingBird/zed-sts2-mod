@@ -66,8 +66,8 @@ public class ZedsHeart : ZedRelic
      * even if an old used state was restored from a save.
      */
     public override bool IsUsedUp =>
-        WasSuperReincarnationUsed &&
-        !IsMaxSuperReincarnationLevel;
+        IsMaxSuperReincarnationLevel ||
+        WasSuperReincarnationUsed;
 
     public bool CanSuperReincarnate =>
         !IsMaxSuperReincarnationLevel &&
@@ -193,16 +193,11 @@ public class ZedsHeart : ZedRelic
 
     private void UpdateDisplay()
     {
-        if (IsMaxSuperReincarnationLevel)
-        {
-            Status = RelicStatus.Active;
-        }
-        else
-        {
-            Status = WasSuperReincarnationUsed
+        Status =
+            IsMaxSuperReincarnationLevel ||
+            WasSuperReincarnationUsed
                 ? RelicStatus.Disabled
                 : RelicStatus.Active;
-        }
 
         InvokeDisplayAmountChanged();
     }
@@ -247,29 +242,14 @@ public class ZedsHeart : ZedRelic
             room.RoomType == RoomType.Elite ||
             room.RoomType == RoomType.Boss;
 
-        if (isCheckpointCombat)
+        if (isCheckpointCombat && !IsMaxSuperReincarnationLevel)
         {
-            if (IsMaxSuperReincarnationLevel)
+            if (wasUnavailableAtVictory)
             {
-                RefreshSuperReincarnation();
-            }
-            else if (wasUnavailableAtVictory)
-            {
-                /*
-                 * Zed used Super Reincarnation during this combat,
-                 * or it was already unavailable before this combat.
-                 *
-                 * The pending level was granted above if applicable.
-                 * The Elite/Boss checkpoint now refreshes availability.
-                 */
                 RefreshSuperReincarnation();
             }
             else
             {
-                /*
-                 * Super Reincarnation remained available throughout
-                 * the combat, so the checkpoint grants one level.
-                 */
                 await GainSuperReincarnationLevel();
             }
         }
@@ -353,10 +333,18 @@ public class ZedsHeart : ZedRelic
         {
             int level = SuperReincarnationLevel;
 
+            bool isEliteOrBoss =
+                Owner.RunState.CurrentRoom is CombatRoom combatRoom &&
+                (combatRoom.RoomType == RoomType.Elite ||
+                 combatRoom.RoomType == RoomType.Boss);
+
             if (level >= 1)
             {
                 decimal dexterityAmount =
                     level >= 6 ? 2m : 1m;
+
+                if (level >= 9 && isEliteOrBoss)
+                    dexterityAmount += 1m;
 
                 await PowerCmd.Apply<DexterityPower>(
                     choiceContext,
@@ -371,6 +359,9 @@ public class ZedsHeart : ZedRelic
             {
                 decimal strengthAmount =
                     level >= 5 ? 2m : 1m;
+
+                if (level >= 9 && isEliteOrBoss)
+                    strengthAmount += 1m;
 
                 await PowerCmd.Apply<StrengthPower>(
                     choiceContext,
@@ -397,14 +388,12 @@ public class ZedsHeart : ZedRelic
             }
         
             if (level >= 8 &&
-                Owner.RunState.CurrentRoom is CombatRoom combatRoom &&
-                (combatRoom.RoomType == RoomType.Elite ||
-                 combatRoom.RoomType == RoomType.Boss))
+                isEliteOrBoss)
             {
                 await PowerCmd.Apply<PlatingPower>(
                     choiceContext,
                     Owner.Creature,
-                    6m,
+                    5m,
                     Owner.Creature,
                     null);
             }

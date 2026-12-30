@@ -20,14 +20,14 @@ public class FocusFire() : ZedCard(
         new PowerVar<StaticPower>(
             1m),
 
-        new PowerVar<VulnerablePower>(
+        new PowerVar<SunderPower>(
             1m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         HoverTipFactory.FromPower<StaticPower>(),
-        HoverTipFactory.FromPower<VulnerablePower>()
+        HoverTipFactory.FromPower<SunderPower>()
     ];
 
     protected override bool ShouldGlowGoldInternal =>
@@ -53,10 +53,10 @@ public class FocusFire() : ZedCard(
             Owner.Creature,
             this);
 
-        await PowerCmd.Apply<VulnerablePower>(
+        await PowerCmd.Apply<SunderPower>(
             choiceContext,
             play.Target,
-            DynamicVars.Vulnerable.BaseValue *
+            DynamicVars["SunderPower"].BaseValue *
             multiplier,
             Owner.Creature,
             this);

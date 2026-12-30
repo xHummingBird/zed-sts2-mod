@@ -12,6 +12,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
 using Zed.ZedCode.Extensions;
+using Zed.ZedCode.Powers;
 
 namespace Zed.ZedCode.Cards.Common;
 
@@ -25,12 +26,12 @@ public class Thundersault()
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(6, ValueProp.Move),
-        new PowerVar<VulnerablePower>(1)
+        new PowerVar<SunderPower>(1)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
-        HoverTipFactory.FromPower<VulnerablePower>()
+        HoverTipFactory.FromPower<SunderPower>()
     ];
 
     private static async Task WaitUntil(
@@ -108,10 +109,10 @@ public class Thundersault()
                 .Execute(choiceContext);
         }
         // APPLY VULNERABLE AFTER RETREAT
-        await PowerCmd.Apply<VulnerablePower>(
+        await PowerCmd.Apply<SunderPower>(
             choiceContext,
             target,
-            DynamicVars.Vulnerable.BaseValue,
+            DynamicVars["SunderPower"].BaseValue,
             ownerCreature,
             this);
     }
@@ -119,6 +120,6 @@ public class Thundersault()
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(2m);
-        DynamicVars.Vulnerable.UpgradeValueBy(1m);
+        DynamicVars["SunderPower"].UpgradeValueBy(1m);
     }
 }

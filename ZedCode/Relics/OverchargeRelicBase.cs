@@ -446,6 +446,28 @@ public abstract class OverchargeRelicBase : ZedRelic
 
         IsActivating = false;
     }
+    
+    public override Task AfterRoomEntered(
+        AbstractRoom room)
+    {
+        if (!room.RoomType.IsCombatRoom() &&
+            room.RoomType != RoomType.Event)
+        {
+            return Task.CompletedTask;
+        }
+
+        if (Owner.Character is not Character.Zed zed)
+            return Task.CompletedTask;
+
+        if (!LocalContext.IsMe(Owner.Creature))
+            return Task.CompletedTask;
+
+        zed.PlayAnimation(
+            Owner.Creature,
+            "idle");
+
+        return Task.CompletedTask;
+    }
 
     // =====================================================================
     // CARD PLAY
@@ -467,15 +489,6 @@ public abstract class OverchargeRelicBase : ZedRelic
          */
         if (cardPlay.Card is PolarOpposite)
         {
-            if (hadOvercharge)
-            {
-                if (!Owner.Creature.HasPower<OverclockPower>())
-                {
-                    await DischargeOvercharge(
-                        choiceContext);
-                }
-            }
-
             await GainOvercharge(
                 choiceContext,
                 3,

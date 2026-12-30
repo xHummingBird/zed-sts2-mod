@@ -5,7 +5,7 @@
   "ZED-DEFEND_ZED.description": "Gain {Block:diff()} [gold]Block[/gold].",
   "ZED-DEFEND_ZED.title": "Defend",
 
-  "ZED-THUNDER_RUSH.description": "Deal {Damage:diff()} damage. \n{OverchargeIcon}: Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-THUNDER_RUSH.description": "Deal {Damage:diff()} damage. \n{OverchargeIcon}: Apply {SunderPower:diff()} [purple]Sunder[/purple].",
   "ZED-THUNDER_RUSH.title": "Thunder Rush",
 
   "ZED-STATIC_SHOCK.description": "Apply {StaticPower:diff()} [gold]Static[/gold].",
@@ -107,7 +107,7 @@
   "ZED-SURGE_PROTECTOR.description": "Gain {Block:diff()} [gold]Block[/gold]. \nIf you have performed [gold]Discharge[/gold] this turn, this card costs 0{energyPrefix:energyIcons(1)}.",
   "ZED-SURGE_PROTECTOR.title": "Surge Protector",
 
-  "ZED-BANTER.description": "Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-BANTER.description": "Apply {SunderPower:diff()} [purple]Sunder[/purple].",
   "ZED-BANTER.title": "Banter",
 
   "ZED-POWER_SUPPLY.description": "Consume all {ChargeIcon}. Gain {VigorPower:diff()} [gold]Vigor[/gold] for each {ChargeIcon} consumed.",
@@ -131,7 +131,7 @@
   "ZED-FINAL_SHOWDOWN.description": "Next turn, deal double damage. \nIf fighting an Elite or Boss, deal double damage this turn as well.",
   "ZED-FINAL_SHOWDOWN.title": "Final Showdown",
 
-  "ZED-FOCUS_FIRE.description": "Apply {StaticPower:diff()} [gold]Static[/gold] and {VulnerablePower:diff()} [gold]Vulnerable[/gold]. \nIf there is only 1 enemy, {IfUpgraded:show:triple|double} the amount applied.",
+  "ZED-FOCUS_FIRE.description": "Apply {StaticPower:diff()} [gold]Static[/gold] and {SunderPower:diff()} [purple]Sunder[/purple]. \nIf there is only 1 enemy, {IfUpgraded:show:triple|double} the amount applied.",
   "ZED-FOCUS_FIRE.title": "Focus Fire",
 
   "ZED-EMERGENCY_EXIT.description": "Gain {BufferPower:diff()} [gold]Buffer[/gold]. \nConsume all {ChargeIcon}. \nYou cannot gain {ChargeIcon} this turn.",
@@ -194,7 +194,7 @@
   "ZED-LIGHTNING_STRIKE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times to random enemies. \n{OverchargeIcon}: Hit {AdditionalHits:diff()} additional {AdditionalHits:plural:time|times}.",
   "ZED-LIGHTNING_STRIKE.title": "Lightning Strike",
 
-  "ZED-THUNDERSAULT.description": "Deal {Damage:diff()} damage. \nApply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-THUNDERSAULT.description": "Deal {Damage:diff()} damage. \nApply {SunderPower:diff()} [purple]Sunder[/purple].",
   "ZED-THUNDERSAULT.title": "Thundersault",
 
   "ZED-KICKSTART.description": "Deal {Damage:diff()} damage. \nReturn a random 0{energyPrefix:energyIcons(1)} card from your [gold]Discard Pile[/gold] to your [gold]Hand[/gold].",
@@ -210,7 +210,7 @@
   "ZED-AFTERSHOCK.description": "Deal {Damage:diff()} damage. \nCan only be played if you have performed [gold]Discharge[/gold] this turn.",
   "ZED-AFTERSHOCK.title": "Aftershock",
 
-  "ZED-LIGHTNING_ANNIHILATION.description": "Deal {Damage:diff()} damage. Apply {StaticPower:diff()} [gold]Static[/gold] and {VulnerablePower:diff()} [gold]Vulnerable[/gold]. \n{OverchargeIcon}: Hits ALL enemies.",
+  "ZED-LIGHTNING_ANNIHILATION.description": "Deal {Damage:diff()} damage. Apply {StaticPower:diff()} [gold]Static[/gold] and {SunderPower:diff()} [purple]Sunder[/purple]. \n{OverchargeIcon}: Hits ALL enemies.",
   "ZED-LIGHTNING_ANNIHILATION.title": "Lightning Annihilation",
 
   "ZED-LIGHTNING_VORTEX.description": "Deal {Damage:diff()} damage X times to ALL enemies. \n{OverchargeIcon}: Increase X by 1.",
@@ -231,7 +231,7 @@
   "ZED-PLASMA_DRIVE.description": "Deal {Damage:diff()} damage {HitCount:diff()} times to ALL enemies. \nRetain your [gold]Hand[/gold] this turn. \nNext turn, gain {Energy:energyIcons()}.",
   "ZED-PLASMA_DRIVE.title": "Plasma Drive",
 
-  "ZED-Z_INFINITY.description": "Deal {Damage:diff()} damage {HitCount:diff()} times. \n{OverchargeIcon}: Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
+  "ZED-Z_INFINITY.description": "Deal {Damage:diff()} damage {HitCount:diff()} times. \n{OverchargeIcon}: Apply {SunderPower:diff()} [purple]Sunder[/purple].",
   "ZED-Z_INFINITY.title": "Z Infinity",
 
   "ZED-LAST_DAMNATION.description": "Deal {Damage:diff()} damage to ALL enemies. \nCosts 1{energyPrefix:energyIcons(1)} less for each [gold]Discharge[/gold] performed this combat.",

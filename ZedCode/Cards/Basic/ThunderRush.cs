@@ -18,7 +18,7 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
     protected override IEnumerable<DynamicVar> CanonicalVars => 
     [
         new DamageVar(7, ValueProp.Move),
-        new PowerVar<VulnerablePower>(1)
+        new PowerVar<SunderPower>(1)
     ];
     
     protected override bool ShouldGlowGoldInternal =>
@@ -27,7 +27,7 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         HoverTipFactory.FromPower<OverchargePower>(),
-        HoverTipFactory.FromPower<VulnerablePower>()
+        HoverTipFactory.FromPower<SunderPower>()
     ];
 
     protected override async Task OnPlay(
@@ -58,7 +58,7 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
                 .WithHitFx(null, "res://Zed/sfx/from_tifa/punch_hit_hard.wav")
                 .Execute(choiceContext);
             if (ownerCreature.HasPower<OverchargePower>())
-                await PowerCmd.Apply<VulnerablePower>(choiceContext, play.Target, DynamicVars.Vulnerable.BaseValue,
+                await PowerCmd.Apply<SunderPower>(choiceContext, play.Target, DynamicVars["SunderPower"].BaseValue,
                     Owner.Creature, this);
             await zed.Retreat(ownerCreature, duration: 0.2F);
             CenterCardCinematic.End(RunManager.Instance.NetService.NetId);
@@ -71,6 +71,6 @@ public class ThunderRush() : ZedCard(1, CardType.Attack,
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(3);
-        DynamicVars.Vulnerable.UpgradeValueBy(1);
+        DynamicVars["SunderPower"].UpgradeValueBy(1);
     }
 }

@@ -27,13 +27,13 @@ public class ZInfinity()
     [
         new DamageVar(7m, ValueProp.Move),
         new HitCountVar(3),
-        new PowerVar<VulnerablePower>(3)
+        new PowerVar<SunderPower>(3)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         HoverTipFactory.FromPower<OverchargePower>(),
-        HoverTipFactory.FromPower<VulnerablePower>()
+        HoverTipFactory.FromPower<SunderPower>()
     ];
 
     protected override bool ShouldGlowGoldInternal =>
@@ -270,10 +270,10 @@ public class ZInfinity()
 
             if (overcharged && ownerCreature != null)
             {
-                await PowerCmd.Apply<VulnerablePower>(
+                await PowerCmd.Apply<SunderPower>(
                     choiceContext,
                     target,
-                    DynamicVars.Vulnerable.BaseValue,
+                    DynamicVars["SunderPower"].BaseValue,
                     ownerCreature,
                     this);
             }
@@ -291,6 +291,6 @@ public class ZInfinity()
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(2m);
-        DynamicVars.Vulnerable.UpgradeValueBy(1m);
+        DynamicVars["SunderPower"].UpgradeValueBy(1m);
     }
 }

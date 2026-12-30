@@ -49,14 +49,14 @@ public class LightningAnnihilation()
     [
         new DamageVar(8, ValueProp.Move),
         new PowerVar<StaticPower>(1),
-        new PowerVar<VulnerablePower>(1)
+        new PowerVar<SunderPower>(1)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         HoverTipFactory.FromPower<OverchargePower>(),
         HoverTipFactory.FromPower<StaticPower>(),
-        HoverTipFactory.FromPower<VulnerablePower>()
+        HoverTipFactory.FromPower<SunderPower>()
     ];
 
     // =============================================================
@@ -220,10 +220,10 @@ public class LightningAnnihilation()
                     ownerCreature,
                     this);
 
-                await PowerCmd.Apply<VulnerablePower>(
+                await PowerCmd.Apply<SunderPower>(
                     choiceContext,
                     enemy,
-                    DynamicVars.Vulnerable.BaseValue,
+                    DynamicVars["SunderPower"].BaseValue,
                     ownerCreature,
                     this);
             }
@@ -242,8 +242,6 @@ public class LightningAnnihilation()
     {
         DynamicVars.Damage.UpgradeValueBy(2m);
         DynamicVars["StaticPower"].UpgradeValueBy(1m);
-        DynamicVars.Vulnerable.UpgradeValueBy(1m);
-
-        AddKeyword(CardKeyword.Innate);
+        DynamicVars["SunderPower"].UpgradeValueBy(1m);
     }
 }

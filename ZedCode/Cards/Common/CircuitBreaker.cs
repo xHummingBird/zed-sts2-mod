@@ -86,30 +86,28 @@ public class CircuitBreaker() : ZedCard(
         }
     }
 
-    public override Task AfterCardEnteredCombat(
-        CardModel card)
+    public override bool TryModifyEnergyCostInCombatLate(
+        CardModel card,
+        decimal originalCost,
+        out decimal modifiedCost)
     {
+        modifiedCost = originalCost;
+
         if (card != this)
-            return Task.CompletedTask;
+            return false;
 
-        UpdateCost();
-
-        return Task.CompletedTask;
-    }
-
-    public void UpdateCost()
-    {
         int charge =
             OverchargeRelicBase.GetCurrentCharge(
                 Owner);
 
-        int cost =
-            Math.Max(
-                0,
-                3 - charge);
+        if (charge <= 0)
+            return false;
 
-        EnergyCost.SetThisTurn(
-            cost);
+        modifiedCost = Math.Max(
+            0m,
+            originalCost - charge);
+
+        return true;
     }
 
     protected override void OnUpgrade()
