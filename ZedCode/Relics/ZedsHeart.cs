@@ -64,8 +64,8 @@ public class ZedsHeart : ZedRelic
         !IsMaxSuperReincarnationLevel;
 
     public bool CanSuperReincarnate =>
-        !WasSuperReincarnationUsed ||
-        IsMaxSuperReincarnationLevel;
+        !IsMaxSuperReincarnationLevel &&
+        !WasSuperReincarnationUsed;
 
     [SavedProperty]
     public int SuperReincarnationLevel

@@ -11,7 +11,7 @@ using Zed.ZedCode.Powers;
 
 namespace Zed.ZedCode.Cards.Basic;
 
-public class StaticShock() : ZedCard(1, CardType.Attack,
+public class StaticShock() : ZedCard(1, CardType.Skill,
     CardRarity.Basic, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => 

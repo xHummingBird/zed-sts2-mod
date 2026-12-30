@@ -362,7 +362,7 @@ public static class BattleTheme
          * Keep vanilla music muted through the victory sequence.
          */
         //MuteVanillaMusic();
-        StopVanillaMusicOnly();
+        //StopVanillaMusicOnly();
 
         string path =
             isBoss
@@ -436,9 +436,9 @@ public static class BattleTheme
     {
         StopBattleMusic();
         StopFanfare();
-
-        //RestoreVanillaMusic();
-        ResumeVanillaMusic();
+        
+        if (ZedConfig.EnableCustomBattleMusic)
+            ResumeVanillaMusic();
 
         GD.Print(
             "Stopped all Zed music");

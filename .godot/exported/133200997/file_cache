@@ -1,6 +1,8 @@
 res://Zed/images/charui/char_selection_bg_zed.tscn::6c92e195d993209b264e0513c94749f7::1796219861::res://.godot/exported/133200997/export-8b8a0943898c79ee152d6a4b818d4a50-char_selection_bg_zed.scn
 res://Zed/scenes/charge_display.tscn::613a68eb5e920a86897c3cb9eb09a941::1795957505::res://.godot/exported/133200997/export-79aedf41c1be3ee91cf688ad7629aee0-charge_display.scn
-res://Zed/scenes/selection_reticle.tscn::d6705d361e113d363fe70a84b5f6301a::1795950875::res://.godot/exported/133200997/export-bf4d343858f4ffd724dda4088d335424-selection_reticle.scn
+res://Zed/scenes/selection_reticle.tscn::de75087a4b346797ba8f1efe2f06c2e9::1798610198::res://.godot/exported/133200997/export-bf4d343858f4ffd724dda4088d335424-selection_reticle.scn
 res://Zed/scenes/sr_display.tscn::c7bd4b08698cdd78044f7844397b2a1e::1795957668::res://.godot/exported/133200997/export-89016e3668d3240daedb86bd9ea6a365-sr_display.scn
-res://Zed/scenes/vfx.tscn::b8dac55cd59b385cf68705bfd63fac23::1796210010::res://.godot/exported/133200997/export-b98ff4ae6d1a5e619d05adf6210d7b46-vfx.scn
-res://Zed/scenes/zed.tscn::51566643a0368d958c64332be8cea1d1::1796220620::res://.godot/exported/133200997/export-88acb1042bb506d01c58d526aaf3ff91-zed.scn
+res://Zed/scenes/vfx.tscn::0029939448e64b4b8f15b15dc3ee97b3::1798606198::res://.godot/exported/133200997/export-b98ff4ae6d1a5e619d05adf6210d7b46-vfx.scn
+res://Zed/scenes/zed.tscn::ccd47cf069e4e13abaa1eaea7eaba497::1798472170::res://.godot/exported/133200997/export-88acb1042bb506d01c58d526aaf3ff91-zed.scn
+res://Zed/scenes/zed_merchant.tscn::31fae45c739d60147f3707ed1d963e1a::1798610681::res://.godot/exported/133200997/export-7356df76e9876efee91c9c0e87e30297-zed_merchant.scn
+res://Zed/scenes/zed_rest_site.tscn::721d5d6606458f1aa08fe707ccdff8c9::1798622180::res://.godot/exported/133200997/export-5613104c1e1dcc21d2b59551660be175-zed_rest_site.scn

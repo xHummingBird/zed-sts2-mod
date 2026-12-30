@@ -9,7 +9,7 @@ using Zed.ZedCode.Powers;
 namespace Zed.ZedCode.Cards.Common;
 
 public class WireTransfer() : ZedCard(
-    0,
+    1,
     CardType.Skill,
     CardRarity.Common,
     TargetType.AllEnemies)

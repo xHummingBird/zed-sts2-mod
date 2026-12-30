@@ -1,7 +1,7 @@
 {
   "ZED_CHARGE.title": "Charge",
-  "ZED_CHARGE.description": "At 3 Charge, become [gold]Overcharged[/gold]. While Overcharged, Attacks [gold]Discharge[/gold] damage equal to your current Charge to ALL enemies, then lose 1 Charge.",
+  "ZED_CHARGE.description": "At 3 [gold]Charge[/gold], become [gold]Overcharged[/gold]. While Overcharged, Attacks [gold]Discharge[/gold] damage equal to your current Charge to ALL enemies, then lose 1 [gold]Charge[/gold].",
 
   "ZED_SUPER_REINCARNATION.title": "Super Reincarnation",
-  "ZED_SUPER_REINCARNATION.description": "[gold]Lv. 1:[/gold] +1 [gold]Dexterity[/gold].\n[gold]Lv. 2:[/gold] +1 [gold]Strength[/gold].\n[gold]Lv. 3:[/gold] Start Combat with 1 [gold]Charge[/gold].\n[gold]Lv. 4:[/gold] +1 [gold]Discharge[/gold] damage.\n[gold]Lv. 5:[/gold] +1 [gold]Strength[/gold].\n[gold]Lv. 6:[/gold] +1 Dexterity.\n[gold]Lv. 7:[/gold] +1 card draw each turn.\n[gold]Lv. 8:[/gold] Start with maximum [gold]Charge[/gold].\n[gold]Lv. 9:[/gold] Deal 20% more damage.\n[gold]Lv. 10:[/gold] Gain 40 Max HP."
+  "ZED_SUPER_REINCARNATION.description": "[gold]Lv. 1:[/gold] +1 [gold]Dexterity[/gold].\n[gold]Lv. 2:[/gold] +1 [gold]Strength[/gold].\n[gold]Lv. 3:[/gold] Start combat with 1 [gold]Charge[/gold].\n[gold]Lv. 4:[/gold] Draw 1 additional card each turn during Elite and Boss combats.\n[gold]Lv. 5:[/gold] +1 [gold]Strength[/gold].\n[gold]Lv. 6:[/gold] +1 [gold]Dexterity[/gold].\n[gold]Lv. 7:[/gold] +1 [gold]Discharge[/gold] damage.\n[gold]Lv. 8:[/gold] Gain 6 [gold]Plating[/gold] during Elite and Boss combats.\n[gold]Lv. 9:[/gold] Deal 25% more Attack damage during Elite and Boss combats.\n[gold]Lv. 10:[/gold] Gain 40 Max HP. Start combat fully [gold]Overcharged[/gold]."
 }
