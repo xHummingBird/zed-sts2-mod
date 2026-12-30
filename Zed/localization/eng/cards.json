@@ -152,7 +152,7 @@
   "ZED-STATIC_CHARGE.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold]. \nGain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Static[/gold] on ALL enemies.",
   "ZED-STATIC_CHARGE.title": "Static Charge",
 
-  "ZED-DEATH_STRIKE.description": "Deal {CalculatedDamage:diff()} damage. \nDeal {CalculationExtra:diff()} additional damage for each [gold]Super Reincarnation Level[/gold].",
+  "ZED-DEATH_STRIKE.description": "Deal {CalculatedDamage:diff()} damage. \nDeal {ExtraDamage:diff()} additional damage for each [gold]Super Reincarnation Level[/gold].",
   "ZED-DEATH_STRIKE.title": "Death Strike",
 
   "ZED-CHEAP_SHOT.description": "Deal {Damage:diff()} damage. \nIf you have played a 0 {energyPrefix:energyIcons(1)} card this turn, this card costs 0 {energyPrefix:energyIcons(1)}.",

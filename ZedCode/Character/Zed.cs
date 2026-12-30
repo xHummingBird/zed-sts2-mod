@@ -126,6 +126,11 @@ public class Zed : PlaceholderCharacterModel
     private const string CustomVisualScenePath =
         "res://Zed/scenes/zed.tscn";
     
+    public override string? CustomArmPointingTexturePath => "zed_hand_point.png".CharacterUiPath();
+    public override string? CustomArmRockTexturePath => "zed_hand_rock.png".CharacterUiPath();
+    public override string? CustomArmPaperTexturePath => "zed_hand_paper.png".CharacterUiPath();
+    public override string? CustomArmScissorsTexturePath => "zed_hand_scissor.png".CharacterUiPath();
+    
     public override string CustomRestSiteAnimPath => "res://Zed/scenes/zed_rest_site.tscn";
 
     public override string CustomMerchantAnimPath => "res://Zed/scenes/zed_merchant.tscn";

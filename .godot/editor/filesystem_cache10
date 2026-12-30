@@ -5,7 +5,7 @@ Zed.json::JSON::-1::1798622728::0::1::::<><><>0<>0<><>::
 ::res://bin/::1795966944
 ::res://bin/ExportRelease/::1795966944
 ::res://bin/ExportRelease/net9.0/::1795966944
-::res://bin/ExportRelease/net9.0/publish/::1798627314
+::res://bin/ExportRelease/net9.0/publish/::1798627711
 Zed.deps.json::JSON::-1::1798622495::0::1::::<><><>0<>0<><>::
 ::res://Zed/::1796217596
 mod_image.png::CompressedTexture2D::371945175034392816::1795953328::1795956802::1::::<><><>0<>0<>2028915e52c04ad3a9a14374086fc7cf<>res://.godot/imported/mod_image.png-2972d65d90ac58de6142f2944ebf3d3d.ctex::
@@ -244,9 +244,9 @@ slash_4.png::CompressedTexture2D::2863747379028370642::1796307981::1796307995::1
 slash_5.png::CompressedTexture2D::4819331781219287857::1796307986::1796307995::1::::<><><>0<>0<>8ac7a320192c961fcca0697236955729<>res://.godot/imported/slash_5.png-90a57d9f3cea8b32440d9f59e33a03d5.ctex::
 slash_6.png::CompressedTexture2D::2244069836253965079::1796307994::1796307995::1::::<><><>0<>0<>2c8d0d18453316a23e81223c64edbc4a<>res://.godot/imported/slash_6.png-789122f7803e6e814609b08ee51d3697.ctex::
 ::res://Zed/localization/::1795953327
-::res://Zed/localization/eng/::1798626464
+::res://Zed/localization/eng/::1798627686
 ancients.json::JSON::-1::1796132257::0::1::::<><><>0<>0<><>::
-cards.json::JSON::-1::1798626464::0::1::::<><><>0<>0<><>::
+cards.json::JSON::-1::1798627686::0::1::::<><><>0<>0<><>::
 card_keywords.json::JSON::-1::1796132257::0::1::::<><><>0<>0<><>::
 characters.json::JSON::-1::1795965657::0::1::::<><><>0<>0<><>::
 powers.json::JSON::-1::1796398206::0::1::::<><><>0<>0<><>::

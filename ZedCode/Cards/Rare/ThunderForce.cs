@@ -26,7 +26,6 @@ public class ThunderForce()
     [
         new CalculationBaseVar(0m),
         new ExtraDamageVar(5m),
-
         new CalculatedDamageVar(ValueProp.Move)
             .WithMultiplier(
                 static (CardModel card, Creature? target) =>

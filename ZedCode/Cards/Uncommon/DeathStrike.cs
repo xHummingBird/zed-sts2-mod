@@ -24,7 +24,7 @@ public class DeathStrike() : ZedCard(
         new CalculationBaseVar(
             6m),
 
-        new CalculationExtraVar(
+        new ExtraDamageVar(
             2m),
 
         new CalculatedDamageVar(
@@ -107,7 +107,7 @@ public class DeathStrike() : ZedCard(
 
     protected override void OnUpgrade()
     {
-        DynamicVars.CalculationExtra
+        DynamicVars.ExtraDamage
             .UpgradeValueBy(
                 1m);
     }
