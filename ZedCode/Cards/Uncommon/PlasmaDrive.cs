@@ -189,8 +189,7 @@ public class PlasmaDrive()
                             // SECOND SWING - 850MS
                             await WaitUntil(timer, 850);
 
-                            SfxCmd.Play(
-                                "res://Zed/sfx/sword_swing.wav");
+                            SfxCmd.Play("res://Zed/sfx/hit_special.wav", 0.7f);
 
                             SfxCmd.Play(
                                 "res://Zed/sfx/from_killia/charge_thunder (2).wav");

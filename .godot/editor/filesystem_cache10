@@ -5,7 +5,7 @@ Zed.json::JSON::-1::1798622728::0::1::::<><><>0<>0<><>::
 ::res://bin/::1795966944
 ::res://bin/ExportRelease/::1795966944
 ::res://bin/ExportRelease/net9.0/::1795966944
-::res://bin/ExportRelease/net9.0/publish/::1798625827
+::res://bin/ExportRelease/net9.0/publish/::1798626720
 Zed.deps.json::JSON::-1::1798622495::0::1::::<><><>0<>0<><>::
 ::res://Zed/::1796217596
 mod_image.png::CompressedTexture2D::371945175034392816::1795953328::1795956802::1::::<><><>0<>0<>2028915e52c04ad3a9a14374086fc7cf<>res://.godot/imported/mod_image.png-2972d65d90ac58de6142f2944ebf3d3d.ctex::
@@ -244,9 +244,9 @@ slash_4.png::CompressedTexture2D::2863747379028370642::1796307981::1796307995::1
 slash_5.png::CompressedTexture2D::4819331781219287857::1796307986::1796307995::1::::<><><>0<>0<>8ac7a320192c961fcca0697236955729<>res://.godot/imported/slash_5.png-90a57d9f3cea8b32440d9f59e33a03d5.ctex::
 slash_6.png::CompressedTexture2D::2244069836253965079::1796307994::1796307995::1::::<><><>0<>0<>2c8d0d18453316a23e81223c64edbc4a<>res://.godot/imported/slash_6.png-789122f7803e6e814609b08ee51d3697.ctex::
 ::res://Zed/localization/::1795953327
-::res://Zed/localization/eng/::1798625418
+::res://Zed/localization/eng/::1798626464
 ancients.json::JSON::-1::1796132257::0::1::::<><><>0<>0<><>::
-cards.json::JSON::-1::1798625418::0::1::::<><><>0<>0<><>::
+cards.json::JSON::-1::1798626464::0::1::::<><><>0<>0<><>::
 card_keywords.json::JSON::-1::1796132257::0::1::::<><><>0<>0<><>::
 characters.json::JSON::-1::1795965657::0::1::::<><><>0<>0<><>::
 powers.json::JSON::-1::1796398206::0::1::::<><><>0<>0<><>::
@@ -260,16 +260,17 @@ static_hover_tips.json::JSON::-1::1798611530::0::1::::<><><>0<>0<><>::
 2-22. Map to the Future.mp3::AudioStreamMP3::7871208852445574327::1796218148::1796218211::1::::<><><>0<>0<>c652b28dba581b236eb2f11398ddbb74<>res://.godot/imported/2-22. Map to the Future.mp3-a2ed96c056ce96607b3ba6b35e72709b.mp3str::
 2-24. Critical Moment.mp3::AudioStreamMP3::3801892914987163482::1796218153::1796218211::1::::<><><>0<>0<>aef9694c53f353f37c71932a64db2e03<>res://.godot/imported/2-24. Critical Moment.mp3-16ddd71df4318ce09e9c4631ded410bb.mp3str::
 2-33. Reraisa.mp3::AudioStreamMP3::6797758092552630031::1796218152::1796218211::1::::<><><>0<>0<>b8428358ce52935fd73d6279ab5a9046<>res://.godot/imported/2-33. Reraisa.mp3-c37949f93fe64e905d13d49d0677d729.mp3str::
-::res://Zed/scenes/::1798624251
+::res://Zed/scenes/::1798626464
 charge_display.tscn::PackedScene::3379740013784550349::1795957505::0::1::::<><><>0<>0<><>::uid://c3r0tb7ch6kcq::::res://Zed/images/charui/charge_container.png<>uid://ce3g2jbf72l4r::::res://Zed/images/charui/charge.png
 selection_reticle.tscn::PackedScene::2116625996677399230::1798610198::0::1::::<><><>0<>0<><>::uid://bs3iuxdsckduy::::res://ZedCode/Nodes/ZedNSelectionReticle.cs
 sr_display.tscn::PackedScene::4255126411869973367::1795957668::0::1::::<><><>0<>0<><>::uid://du1do11mtkt6t::::res://Zed/images/charui/sr_ui.png
 vfx.tscn::PackedScene::9185449862386316535::1798606198::0::1::::<><><>0<>0<><>::uid://dt2x5xusecf0d::::res://Zed/images/spritesheets/vfx/hit/attack_hit/hit_1.png<>uid://dhfbcsjsk7vb8::::res://Zed/images/spritesheets/vfx/hit/attack_hit/hit_2.png<>uid://cng7e5q6mmer2::::res://Zed/images/spritesheets/vfx/hit/attack_hit/hit_3.png<>uid://b21a1simrfl2j::::res://Zed/images/spritesheets/vfx/hit/attack_hit/hit_4.png<>uid://cy8h5vixx0krn::::res://Zed/images/spritesheets/vfx/hit/attack_hit/hit_5.png<>uid://w7gicpsoh1md::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_1.png<>uid://nyntuegt5ubn::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_2.png<>uid://cnnggkf8oawpp::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_3.png<>uid://b58j6v15biouh::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_4.png<>uid://bobwdad54cnix::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_5.png<>uid://m3bpn8576n0f::::res://Zed/images/spritesheets/vfx/discharge/discharge_1.png<>uid://dryx0o68vj7k3::::res://Zed/images/spritesheets/vfx/discharge/discharge_2.png<>uid://b7da0vmj4axy1::::res://Zed/images/spritesheets/vfx/discharge/discharge_3.png<>uid://cbvovjvjba7uh::::res://Zed/images/spritesheets/vfx/slash/slash_1.png<>uid://dcqj0kebu8v3d::::res://Zed/images/spritesheets/vfx/voltaic.png<>uid://coou5qawwbrje::::res://Zed/images/spritesheets/vfx/slash/slash_2.png<>uid://bkj6yggoggtlx::::res://Zed/images/spritesheets/vfx/slash/slash_3.png<>uid://bg2hrbcx7y3u1::::res://Zed/images/spritesheets/vfx/slash/slash_4.png<>uid://cawrxqaqe017b::::res://Zed/images/spritesheets/vfx/slash/slash_5.png<>uid://68brcx8s55ff::::res://Zed/images/spritesheets/vfx/slash/slash_6.png
-zed.tscn::PackedScene::3975650837010823346::1798624251::0::1::::<><><>0<>0<><>::uid://bm4br5jjd6iej::::res://Zed/images/spritesheets/shadow.png<>uid://byi6ajse5l7jk::::res://Zed/images/spritesheets/idle_normal.png<>uid://cxjynt0mhxbrx::::res://Zed/images/spritesheets/attack_normal.png<>uid://dw6wr84ygojuj::::res://Zed/images/spritesheets/sword_hand_normal.png<>uid://c72b2o70v6v36::::res://Zed/images/spritesheets/vfx/thunder_sword.png<>uid://uc0v8h3agqh2::::res://Zed/images/spritesheets/attack_sr.png<>uid://b4232jqi6sd5u::::res://Zed/images/spritesheets/retreat_normal.png<>uid://cfnbanbijqbn4::::res://Zed/images/spritesheets/retreat_sr.png<>uid://ceubud3ioht4d::::res://Zed/images/spritesheets/kick_normal.png<>uid://bshqfygavr53p::::res://Zed/images/spritesheets/kick_sr.png<>uid://cv0lo37gcqbmf::::res://Zed/images/spritesheets/vfx/thunder_dash.png<>uid://txdslt30fex1::::res://Zed/images/spritesheets/hit_normal.png<>uid://cvqolxg6v6hsi::::res://Zed/images/spritesheets/hit_sr.png<>uid://cx1uuwl8vkcdk::::res://Zed/images/spritesheets/thunder_rush_normal.png<>uid://7qiuu227ka1d::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_1.png<>uid://pfi4xquo2tkc::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_2.png<>uid://ducmy47mq52ii::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_3.png<>uid://c3qcvdr7vnddk::::res://Zed/sfx/from_tifa/kick_hit_2.wav<>uid://cpxyqfcje7h6i::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_4.png<>uid://dvxehbaglomn4::::res://Zed/sfx/from_tifa/kick_up.wav<>uid://bmq2cdnye5a2v::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_5.png<>uid://bh8jt266pk1fd::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_6.png<>uid://bngqnr3708p4d::::res://Zed/sfx/from_killia/charge_thunder (2).wav<>uid://db7kxhrg0q2xl::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_7.png<>uid://be35pkywcy3dh::::res://Zed/images/spritesheets/thunder_rush_sr.png<>uid://dhknybxktvp2f::::res://Zed/images/spritesheets/idle_sr.png<>uid://rnhq5hv8hq3n::::res://Zed/images/spritesheets/victory_normal.png<>uid://culmrxstdvy08::::res://Zed/images/spritesheets/victory_sr.png<>uid://cqtyiwncg310m::::res://Zed/images/spritesheets/sword_attack_normal.png<>uid://cyaysbftve018::::res://Zed/images/spritesheets/sword_attack_sr.png<>uid://dnsoub732e631::::res://Zed/images/spritesheets/sword_hand_sr.png<>uid://dji3lbfvkwkrc::::res://Zed/images/spritesheets/kick_sr_2.png<>uid://cn5c45lnb5dnu::::res://Zed/images/spritesheets/uppercut_normal.png<>uid://tg0mhoko1p7o::::res://Zed/images/spritesheets/uppercut_sr.png<>uid://dwlffdpce18rd::::res://Zed/images/spritesheets/vfx/lightning_ball.png<>uid://w7gicpsoh1md::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_1.png<>uid://nyntuegt5ubn::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_2.png<>uid://cnnggkf8oawpp::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_3.png<>uid://b58j6v15biouh::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_4.png<>uid://bobwdad54cnix::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_5.png<>uid://cheanc0egra4d::::res://Zed/images/spritesheets/vfx/thunder_blast_2.png<>uid://cqxg1wjg8l77g::::res://Zed/images/spritesheets/transform_sr.png<>uid://dfcpqdab5l52i::::res://Zed/images/spritesheets/vfx/transform.png<>uid://d0mrgp7uuqlqe::::res://Zed/images/spritesheets/vfx/thunder_blast.png<>uid://dftgqilomeysh::::res://Zed/images/spritesheets/transform_normal.png
+zed.tscn::PackedScene::3975650837010823346::1798626464::0::1::::<><><>0<>0<><>::uid://bm4br5jjd6iej::::res://Zed/images/spritesheets/shadow.png<>uid://byi6ajse5l7jk::::res://Zed/images/spritesheets/idle_normal.png<>uid://cxjynt0mhxbrx::::res://Zed/images/spritesheets/attack_normal.png<>uid://dw6wr84ygojuj::::res://Zed/images/spritesheets/sword_hand_normal.png<>uid://c72b2o70v6v36::::res://Zed/images/spritesheets/vfx/thunder_sword.png<>uid://uc0v8h3agqh2::::res://Zed/images/spritesheets/attack_sr.png<>uid://b4232jqi6sd5u::::res://Zed/images/spritesheets/retreat_normal.png<>uid://cfnbanbijqbn4::::res://Zed/images/spritesheets/retreat_sr.png<>uid://ceubud3ioht4d::::res://Zed/images/spritesheets/kick_normal.png<>uid://bshqfygavr53p::::res://Zed/images/spritesheets/kick_sr.png<>uid://cv0lo37gcqbmf::::res://Zed/images/spritesheets/vfx/thunder_dash.png<>uid://txdslt30fex1::::res://Zed/images/spritesheets/hit_normal.png<>uid://cvqolxg6v6hsi::::res://Zed/images/spritesheets/hit_sr.png<>uid://cx1uuwl8vkcdk::::res://Zed/images/spritesheets/thunder_rush_normal.png<>uid://7qiuu227ka1d::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_1.png<>uid://pfi4xquo2tkc::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_2.png<>uid://ducmy47mq52ii::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_3.png<>uid://c3qcvdr7vnddk::::res://Zed/sfx/from_tifa/kick_hit_2.wav<>uid://cpxyqfcje7h6i::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_4.png<>uid://dvxehbaglomn4::::res://Zed/sfx/from_tifa/kick_up.wav<>uid://bmq2cdnye5a2v::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_5.png<>uid://bh8jt266pk1fd::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_6.png<>uid://bngqnr3708p4d::::res://Zed/sfx/from_killia/charge_thunder (2).wav<>uid://db7kxhrg0q2xl::::res://Zed/images/spritesheets/vfx/charge/thunder_rush_7.png<>uid://be35pkywcy3dh::::res://Zed/images/spritesheets/thunder_rush_sr.png<>uid://dhknybxktvp2f::::res://Zed/images/spritesheets/idle_sr.png<>uid://rnhq5hv8hq3n::::res://Zed/images/spritesheets/victory_normal.png<>uid://culmrxstdvy08::::res://Zed/images/spritesheets/victory_sr.png<>uid://cqtyiwncg310m::::res://Zed/images/spritesheets/sword_attack_normal.png<>uid://cyaysbftve018::::res://Zed/images/spritesheets/sword_attack_sr.png<>uid://dnsoub732e631::::res://Zed/images/spritesheets/sword_hand_sr.png<>uid://dji3lbfvkwkrc::::res://Zed/images/spritesheets/kick_sr_2.png<>uid://cn5c45lnb5dnu::::res://Zed/images/spritesheets/uppercut_normal.png<>uid://tg0mhoko1p7o::::res://Zed/images/spritesheets/uppercut_sr.png<>uid://dwlffdpce18rd::::res://Zed/images/spritesheets/vfx/lightning_ball.png<>uid://w7gicpsoh1md::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_1.png<>uid://nyntuegt5ubn::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_2.png<>uid://cnnggkf8oawpp::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_3.png<>uid://b58j6v15biouh::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_4.png<>uid://bobwdad54cnix::::res://Zed/images/spritesheets/vfx/hit/normal_hit/hit_5.png<>uid://cheanc0egra4d::::res://Zed/images/spritesheets/vfx/thunder_blast_2.png<>uid://cqxg1wjg8l77g::::res://Zed/images/spritesheets/transform_sr.png<>uid://dfcpqdab5l52i::::res://Zed/images/spritesheets/vfx/transform.png<>uid://d0mrgp7uuqlqe::::res://Zed/images/spritesheets/vfx/thunder_blast.png<>uid://dftgqilomeysh::::res://Zed/images/spritesheets/transform_normal.png
 zed_merchant.tscn::PackedScene::2184088218409222163::1798610681::0::1::::<><><>0<>0<><>::uid://blto7gr3vqo8v::::res://ZedCode/Nodes/ZedNMerchantCharacter.cs<>uid://bm4br5jjd6iej::::res://Zed/images/spritesheets/shadow.png<>uid://bvglbyu76igg8::::res://Zed/images/spritesheets/rest_merchant_normal.png<>uid://decfbv2vfkkb7::::res://Zed/images/spritesheets/rest_merchant_sr.png
 zed_rest_site.tscn::PackedScene::3571307941076571969::1798622180::0::1::::<><><>0<>0<><>::uid://deli03gfgrhj8::::res://ZedCode/Nodes/ZedNRestSiteCharacter.cs<>uid://bm4br5jjd6iej::::res://Zed/images/spritesheets/shadow.png<>uid://bvglbyu76igg8::::res://Zed/images/spritesheets/rest_merchant_normal.png<>uid://decfbv2vfkkb7::::res://Zed/images/spritesheets/rest_merchant_sr.png<>uid://5fkryglj1k0e::::res://Zed/scenes/selection_reticle.tscn
-::res://Zed/sfx/::1796391058
+::res://Zed/sfx/::1798627069
 244-jingle-wave.mp3::AudioStreamMP3::2392899200008398413::1796133840::1796134303::1::::<><><>0<>0<>028e6b69120273fdb47f90d3c662ffb4<>res://.godot/imported/244-jingle-wave.mp3-35169a3b2ca454351cb252ba91ac34db.mp3str::
+hit_special.wav::AudioStreamWAV::1660601276636732118::1782376238::1798627071::1::::<><><>0<>0<>c2459aa45989671d850a37352dcc18d0<>res://.godot/imported/hit_special.wav-1abcf6ef25794ddb6f2905c9c4f07b5b.sample::
 sword_hit.wav::AudioStreamWAV::2926325303210275230::1781948293::1796391058::1::::<><><>0<>0<>d05b316666f155b8d1b692285e72b100<>res://.godot/imported/sword_hit.wav-e1f79f8fcb8fd3b8357208537e5c3a06.sample::
 sword_swing.wav::AudioStreamWAV::4240281154077534608::1781948293::1796391058::1::::<><><>0<>0<>13051725616594757eae0dac833219d2<>res://.godot/imported/sword_swing.wav-04328a72648bc564074b8c79f6e91d1a.sample::
 ::res://Zed/sfx/from_killia/::1796213073
@@ -368,11 +369,11 @@ DefendZed.cs::CSharpScript::5976644989256015384::1796213751::0::1::::<><><>0<>0<
 StaticShock.cs::CSharpScript::824988280913007652::1798617465::0::1::::<><><>0<>0<><>::
 StrikeZed.cs::CSharpScript::9199972261655402333::1796213709::0::1::::<><><>0<>0<><>::
 ThunderRush.cs::CSharpScript::2426008964809364875::1798624760::0::1::::<><><>0<>0<><>::
-::res://ZedCode/Cards/Common/::1798624808
+::res://ZedCode/Cards/Common/::1798626700
 Aftershock.cs::CSharpScript::1036974853285449413::1798447181::0::1::::<><><>0<>0<><>::
 AssaultAndBattery.cs::CSharpScript::8574261991166826494::1796399743::0::1::::<><><>0<>0<><>::
 BadConduct.cs::CSharpScript::3145732901940245212::1796394178::0::1::::<><><>0<>0<><>::
-Banter.cs::CSharpScript::6083523480119262965::1796395783::0::1::::<><><>0<>0<><>::
+Banter.cs::CSharpScript::6083523480119262965::1798626700::0::1::::<><><>0<>0<><>::
 Beatdown.cs::CSharpScript::6407537882785462869::1796400275::0::1::::<><><>0<>0<><>::
 ChainLightning.cs::CSharpScript::1145803198298515688::1798624808::0::1::::<><><>0<>0<><>::
 CheapShot.cs::CSharpScript::4884498974773034418::1796399503::0::1::::<><><>0<>0<><>::
@@ -387,7 +388,7 @@ Nick.cs::CSharpScript::1004627537341841689::1796399863::0::1::::<><><>0<>0<><>::
 PowerSupply.cs::CSharpScript::4552784698084101212::1796395807::0::1::::<><><>0<>0<><>::
 Resistance.cs::CSharpScript::1791055363758989948::1796395546::0::1::::<><><>0<>0<><>::
 ShockBarrier.cs::CSharpScript::4520318987606288389::1796394376::0::1::::<><><>0<>0<><>::
-ShockTherapy.cs::CSharpScript::6605947926343031141::1798393759::0::1::::<><><>0<>0<><>::
+ShockTherapy.cs::CSharpScript::6605947926343031141::1798626550::0::1::::<><><>0<>0<><>::
 SurgeProtector.cs::CSharpScript::6127460550378729097::1798624658::0::1::::<><><>0<>0<><>::
 Thundersault.cs::CSharpScript::4062673816597942045::1798442871::0::1::::<><><>0<>0<><>::
 TripleFlurry.cs::CSharpScript::6589098579866878506::1798471640::0::1::::<><><>0<>0<><>::
@@ -419,22 +420,22 @@ Tenacity.cs::CSharpScript::1234318818839718766::1796392034::0::1::::<><><>0<>0<>
 ThunderForce.cs::CSharpScript::6605028700250073382::1798447103::0::1::::<><><>0<>0<><>::
 ZeroHour.cs::CSharpScript::8477473667001044447::1796391946::0::1::::<><><>0<>0<><>::
 ZombieRevival.cs::CSharpScript::1266039720459313745::1796396626::0::1::::<><><>0<>0<><>::
-::res://ZedCode/Cards/Uncommon/::1798625401
+::res://ZedCode/Cards/Uncommon/::1798626637
 CounterAttack.cs::CSharpScript::3029118490908621176::1798623631::0::1::::<><><>0<>0<><>::
 DeathMatch.cs::CSharpScript::26958254451857673::1796395900::0::1::::<><><>0<>0<><>::
 DeathStrike.cs::CSharpScript::3634917492821500201::1796399384::0::1::::<><><>0<>0<><>::
 DefyDeath.cs::CSharpScript::3404086629456160779::1796392275::0::1::::<><><>0<>0<><>::
-DirectCurrent.cs::CSharpScript::1067596077887519838::1798393828::0::1::::<><><>0<>0<><>::
+DirectCurrent.cs::CSharpScript::1067596077887519838::1798626562::0::1::::<><><>0<>0<><>::
 FeedbackLoop.cs::CSharpScript::5713852413885466935::1796391871::0::1::::<><><>0<>0<><>::
 FocusFire.cs::CSharpScript::7678760404905879000::1796395980::0::1::::<><><>0<>0<><>::
 Fury.cs::CSharpScript::7424651498723763594::1796391884::0::1::::<><><>0<>0<><>::
 JumpStart.cs::CSharpScript::276307719019978381::1796395521::0::1::::<><><>0<>0<><>::
-LightningBlade.cs::CSharpScript::9000461703474809079::1798393230::0::1::::<><><>0<>0<><>::
+LightningBlade.cs::CSharpScript::9000461703474809079::1798626637::0::1::::<><><>0<>0<><>::
 LightningStrike.cs::CSharpScript::8583030498457713666::1798394556::0::1::::<><><>0<>0<><>::
 LightningUppercut.cs::CSharpScript::3750390476055464117::1798454475::0::1::::<><><>0<>0<><>::
 MachPunch.cs::CSharpScript::7516996460951786766::1796399881::0::1::::<><><>0<>0<><>::
 MuscleIncrease.cs::CSharpScript::4867087257245780274::1796391711::0::1::::<><><>0<>0<><>::
-PiercingThunder.cs::CSharpScript::8898483777043459399::1798393863::0::1::::<><><>0<>0<><>::
+PiercingThunder.cs::CSharpScript::8898483777043459399::1798626538::0::1::::<><><>0<>0<><>::
 PlasmaDrive.cs::CSharpScript::434872338006206691::1798624152::0::1::::<><><>0<>0<><>::
 PositiveFeedback.cs::CSharpScript::6090686740035315209::1796391878::0::1::::<><><>0<>0<><>::
 PowerGenerator.cs::CSharpScript::846351276626271750::1796395850::0::1::::<><><>0<>0<><>::
@@ -450,8 +451,8 @@ Zed.cs::CSharpScript::3566914971675673982::1798603826::0::1::::<><><>0<>0<><>::
 ZedCardPool.cs::CSharpScript::3352873163664109534::1796216089::0::1::::<><><>0<>0<><>::
 ZedPotionPool.cs::CSharpScript::1481533309058371699::1795953343::0::1::::<><><>0<>0<><>::
 ZedRelicPool.cs::CSharpScript::7158117505335816736::1795953328::0::1::::<><><>0<>0<><>::
-::res://ZedCode/Extensions/::1798625772
-AudioHelper.cs::CSharpScript::1108959330079932198::1798625772::0::1::::<><><>0<>0<><>::
+::res://ZedCode/Extensions/::1798625908
+AudioHelper.cs::CSharpScript::1108959330079932198::1798625908::0::1::::<><><>0<>0<><>::
 BattleTheme.cs::CSharpScript::4285853537623993161::1798624925::0::1::::<><><>0<>0<><>::
 CenterCardCinematic.cs::CSharpScript::5990845783403123946::1796132892::0::1::::<><><>0<>0<><>::
 Optimisations.cs::CSharpScript::7403723013471294425::1796132892::0::1::::<><><>0<>0<><>::
@@ -459,7 +460,7 @@ RelicPatch.cs::CSharpScript::3106318994987458067::1798551964::0::1::::<><><>0<>0
 StringExtensions.cs::CSharpScript::6793297993710155493::1795953343::0::1::::<><><>0<>0<><>::
 ZedConfig.cs::CSharpScript::113287717163499744::1796132892::0::1::::<><><>0<>0<><>::
 ZedExtensions.cs::CSharpScript::6278986935201962387::1796132892::0::1::::<><><>0<>0<><>::
-ZedMerchantAnimationPatch.cs::CSharpScript::7842040551123654952::1798622455::0::1::::<><><>0<>0<><>::
+ZedMerchantAnimationPatch.cs::CSharpScript::-1::1798622455::0::1::::<><><>0<>0<><>::
 ZedStaticHoverTips.cs::CSharpScript::6974901055536314157::1795960578::0::1::::<><><>0<>0<><>::
 ::res://ZedCode/Mechanics/::1798623067
 ChargeDisplayOverlay.cs::CSharpScript::4881578936699269804::1796219199::0::1::::<><><>0<>0<><>::

@@ -97,8 +97,7 @@ public class VortexSlash()
                 // SWING - 550MS
                 await WaitUntil(timer, 550);
 
-                SfxCmd.Play(
-                    "res://Zed/sfx/sword_swing.wav");
+                SfxCmd.Play("res://Zed/sfx/hit_special.wav", 0.7f);
 
                 SfxCmd.Play(
                     "res://Zed/sfx/from_killia/charge_thunder (2).wav");

@@ -17,7 +17,12 @@ public class Banter() : ZedCard(
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new PowerVar<VulnerablePower>(
-            1m)
+            2m)
+    ];
+    
+    public override IEnumerable<CardKeyword> CanonicalKeywords =>
+    [
+        CardKeyword.Exhaust
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
